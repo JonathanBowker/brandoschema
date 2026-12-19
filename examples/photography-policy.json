@@ -1,0 +1,158 @@
+{
+  "@context": "https://brandoschema.com/context-v1.4.jsonld",
+  "@graph": [
+    {
+      "@id": "https://example.com/brands/abc-example-inc/policies/photography",
+      "@type": "governance.policy",
+      "schema:name": "ABC Example Inc photography policy",
+      "schema:description": "Our photographs look natural and authentic. This policy adopts the photography standard, which holds the rules.",
+      "shared.owner": "Head of Brand",
+      "approvals.approver": "Brand team",
+      "applications.draws_on": {
+        "@id": "https://example.com/brands/abc-example-inc/standards/photography"
+      },
+      "governance.based_on": {
+        "@id": "https://example.com/brands/abc-example-inc/sources/photography-guideline"
+      },
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc",
+        "@type": "brand",
+        "schema:name": "ABC Example Inc",
+        "shared.owner": "Head of Brand",
+        "approvals.approver": "Head of Brand"
+      },
+      "schema:encoding": {
+        "@id": "https://example.com/brands/abc-example-inc/policies/photography.json",
+        "@type": "schema:MediaObject",
+        "schema:encodingFormat": "application/ld+json"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/standards/photography",
+      "@type": "governance.standard",
+      "schema:name": "ABC Example Inc photography standard",
+      "shared.owner": "Brand team",
+      "approvals.approver": "Brand team",
+      "governance.has_rule": [
+        {
+          "@id": "https://example.com/brands/abc-example-inc/rules/photo-daylight"
+        },
+        {
+          "@id": "https://example.com/brands/abc-example-inc/rules/photo-real-activity"
+        }
+      ],
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/rules/photo-daylight",
+      "@type": "governance.rule",
+      "schema:name": "Daylight in photographs",
+      "shared.statement": "Use daylight, not studio flash.",
+      "governance.rule_type": "must",
+      "governance.enforcement_level": "mandatory",
+      "governance.governs": {
+        "@id": "https://example.com/brands/abc-example-inc/styles/visual/photography"
+      },
+      "applications.channel": [
+        "website",
+        "social media"
+      ],
+      "shared.status": "approved",
+      "shared.start_date": "2026-02-02",
+      "shared.reason": "Daylight looks natural. Flash makes a workplace look like a studio.",
+      "approvals.approver": "Brand team",
+      "governance.based_on": {
+        "@id": "https://example.com/brands/abc-example-inc/sources/photography-guideline"
+      },
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/rules/photo-real-activity",
+      "@type": "governance.rule",
+      "schema:name": "Real activity in photographs",
+      "shared.statement": "Show people doing something real, not posing for the camera.",
+      "governance.rule_type": "must",
+      "governance.enforcement_level": "mandatory",
+      "governance.governs": {
+        "@id": "https://example.com/brands/abc-example-inc/styles/visual/photography"
+      },
+      "applications.channel": [
+        "website",
+        "social media"
+      ],
+      "shared.status": "approved",
+      "shared.start_date": "2026-02-02",
+      "shared.reason": "Our customers should recognise their own working day.",
+      "approvals.approver": "Brand team",
+      "governance.based_on": {
+        "@id": "https://example.com/brands/abc-example-inc/sources/photography-guideline"
+      },
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/styles/visual/photography",
+      "@type": "visual_identity.imagery_style",
+      "schema:name": "Photography",
+      "visual_identity.image_type": "photography",
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/sources/photography-guideline",
+      "@type": "governance.source_document",
+      "schema:name": "Brand guideline: photography",
+      "schema:description": "\"Use natural, authentic photography.\"",
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/decisions/photography-rules",
+      "@type": "approvals.decision",
+      "schema:name": "Decision on the photography rules",
+      "approvals.decision_work": [
+        {
+          "@id": "https://example.com/brands/abc-example-inc/rules/photo-daylight"
+        },
+        {
+          "@id": "https://example.com/brands/abc-example-inc/rules/photo-real-activity"
+        }
+      ],
+      "approvals.decision_status": "approved",
+      "approvals.approver": "Brand team",
+      "approvals.decided_by": "Amara Cole, Brand team",
+      "approvals.decision_date": "2026-01-30",
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    },
+    {
+      "@id": "https://example.com/brands/abc-example-inc/exceptions/leadership-portraits",
+      "@type": "approvals.exception",
+      "schema:name": "Studio flash for the leadership portraits",
+      "approvals.decision_work": {
+        "@id": "https://example.com/brands/abc-example-inc/work/leadership-portraits",
+        "@type": "schema:CreativeWork",
+        "schema:name": "Portraits on the leadership web page"
+      },
+      "approvals.exception_rule": {
+        "@id": "https://example.com/brands/abc-example-inc/rules/photo-daylight"
+      },
+      "approvals.decision_expires": "2026-06-30",
+      "approvals.decision_status": "approved",
+      "approvals.approver": "Brand team",
+      "approvals.decided_by": "Amara Cole, Brand team",
+      "approvals.decision_date": "2026-02-20",
+      "shared.belongs_to_brand": {
+        "@id": "https://example.com/brands/abc-example-inc"
+      }
+    }
+  ]
+}

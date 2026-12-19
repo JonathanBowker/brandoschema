@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Brando is an open-source vocabulary for structuring brand identity, governance policies, and content guidelines in machine-readable formats.">
+        <meta name="description" content="An open vocabulary for governing brands in AI systems. Brand rules that people can read and AI systems can apply, delivered through the Model Context Protocol (MCP) or another route.">
       
       
         <meta name="author" content="Jonathan Bowker">
@@ -28,7 +28,7 @@
     
   <title>
     
-      Brando Schema v1.3
+      BGV, the Brand Governance Vocabulary
     
   </title>
 
@@ -59,6 +59,8 @@
     
       <link rel="stylesheet" href="css/styles.css">
     
+      <link rel="stylesheet" href="css/bgv.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -77,6 +79,7 @@
     
   
 
+  
   <!-- Google Tag Manager -->
   <script>
   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -86,23 +89,24 @@
   f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
   </script>
   <!-- End Google Tag Manager -->
+  
 
   
-    <meta name="description" content="Brando is an open-source vocabulary for structuring brand identity, governance policies, and content guidelines in machine-readable formats.">
+    <meta name="description" content="An open vocabulary for governing brands in AI systems. Brand rules that people can read and AI systems can apply, delivered through the Model Context Protocol (MCP) or another route.">
     <meta name="author" content="Jonathan Bowker">
     <meta name="keywords" content="">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Brando Schema v1.3">
-    <meta property="og:description" content="Brando is an open-source vocabulary for structuring brand identity, governance policies, and content guidelines in machine-readable formats.">
+    <meta property="og:title" content="BGV, the Brand Governance Vocabulary">
+    <meta property="og:description" content="An open vocabulary for governing brands in AI systems. Brand rules that people can read and AI systems can apply, delivered through the Model Context Protocol (MCP) or another route.">
     <meta property="og:url" content="https://brandoschema.com/">
     <meta property="og:image" content="">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="">
-    <meta name="twitter:title" content="Brando Schema v1.3">
-    <meta name="twitter:description" content="Brando is an open-source vocabulary for structuring brand identity, governance policies, and content guidelines in machine-readable formats.">
+    <meta name="twitter:title" content="BGV, the Brand Governance Vocabulary">
+    <meta name="twitter:description" content="An open vocabulary for governing brands in AI systems. Brand rules that people can read and AI systems can apply, delivered through the Model Context Protocol (MCP) or another route.">
     <meta name="twitter:image" content="">
   
 
@@ -116,7 +120,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -125,7 +129,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#brando-schema-brand-as-code" class="md-skip">
+        <a href="#bgv-the-brand-governance-vocabulary" class="md-skip">
           Skip to content
         </a>
       
@@ -141,7 +145,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="." title="Brando – Brand-as-Code" class="md-header__button md-logo" aria-label="Brando – Brand-as-Code" data-md-component="logo">
+    <a href="." title="BGV – Brand Governance Vocabulary" class="md-header__button md-logo" aria-label="BGV – Brand Governance Vocabulary" data-md-component="logo">
       
   <img src="assets/images/4x/masthead_logo@4x.png" alt="logo">
 
@@ -154,13 +158,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Brando – Brand-as-Code
+            BGV – Brand Governance Vocabulary
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Brando Schema v1.3
+              BGV, the Brand Governance Vocabulary
             
           </span>
         </div>
@@ -173,7 +177,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
@@ -183,7 +187,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
@@ -276,12 +280,12 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="." title="Brando – Brand-as-Code" class="md-nav__button md-logo" aria-label="Brando – Brand-as-Code" data-md-component="logo">
+    <a href="." title="BGV – Brand Governance Vocabulary" class="md-nav__button md-logo" aria-label="BGV – Brand Governance Vocabulary" data-md-component="logo">
       
   <img src="assets/images/4x/masthead_logo@4x.png" alt="logo">
 
     </a>
-    Brando – Brand-as-Code
+    BGV – Brand Governance Vocabulary
   </label>
   
     <div class="md-nav__source">
@@ -365,10 +369,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#brando-schema-v13-governance-framework-for-ai-brands" class="md-nav__link">
+  <a href="#an-open-vocabulary-for-governing-brands-in-ai-systems" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Brando Schema v1.3 - Governance Framework for AI Brands
+        An open vocabulary for governing brands in AI systems
       
     </span>
   </a>
@@ -376,10 +380,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-brando-is" class="md-nav__link">
+  <a href="#why-brands-need-bgv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What Brando Is
+        Why brands need BGV
       
     </span>
   </a>
@@ -387,10 +391,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-new-v13-example-format" class="md-nav__link">
+  <a href="#from-guideline-to-policy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The New v1.3 Example Format
+        From guideline to policy
       
     </span>
   </a>
@@ -398,71 +402,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-it-works" class="md-nav__link">
+  <a href="#applying-policy-to-intent" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How It Works
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="How It Works">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-author-the-entity-as-a-document" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Author the entity as a document
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-store-the-triad-as-files" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Store the triad as files
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-serve-the-structured-content-to-systems" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Serve the structured content to systems
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-retrieve-and-apply-at-runtime" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. Retrieve and apply at runtime
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-brando-is-not" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What Brando Is Not
+        Applying policy to intent
       
     </span>
   </a>
@@ -470,10 +413,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#implementation" class="md-nav__link">
+  <a href="#what-bgv-does" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Implementation
+        What BGV does
       
     </span>
   </a>
@@ -481,10 +424,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-ibom-methodology" class="md-nav__link">
+  <a href="#what-this-site-is-for" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The IBOM Methodology
+        What this site is for
       
     </span>
   </a>
@@ -492,10 +435,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#contributing" class="md-nav__link">
+  <a href="#what-bgv-covers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Contributing
+        What BGV covers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#one-rule-two-forms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        One rule, two forms
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-names-fit-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the names fit together
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-use-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to use it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#read-more" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Read more
       
     </span>
   </a>
@@ -506,18 +493,7 @@
   <a href="#licence-trade-marks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Licence &amp; Trade Marks
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#getting-started" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting Started
+        Licence &amp; trade marks
       
     </span>
   </a>
@@ -539,6 +515,12 @@
   
   
     
+    
+      
+        
+      
+        
+      
     
     
     
@@ -616,70 +598,14 @@
   
   
     <li class="md-nav__item">
-      <a href="getting-started-markdown/" class="md-nav__link">
+      <a href="build-your-own-dataset/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Quickstart (Markdown)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="getting-started-yaml/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Quickstart (YAML)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="getting-started-jsonld/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Quickstart (JSON)
+    Build your brand dataset
   
 
     
@@ -708,6 +634,28 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -727,7 +675,7 @@
   <span class="md-ellipsis">
     
   
-    Entity Types
+    Entities
   
 
     
@@ -743,7 +691,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Entity Types
+    Entities
   
 
           </label>
@@ -756,7 +704,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/" class="md-nav__link">
+      <a href="entities/" class="md-nav__link">
         
   
   
@@ -783,7 +731,61 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="entities/brand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
     
+  
+    Brand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -794,17 +796,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_3" >
         
           
-          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/strategy/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Strategy and planning
+    Strategy
   
 
     
@@ -812,19 +815,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Strategy and planning
+    Strategy
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -833,14 +844,14 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/strategy-and-planning/market-report/" class="md-nav__link">
+      <a href="entities/mission/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Market report
+    Mission
   
 
     
@@ -861,7 +872,1421 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/strategy-and-planning/campaign-strategy/" class="md-nav__link">
+      <a href="entities/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/core-value/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core value
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/brand-promise/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand promise
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/market-position/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market position
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/brand-narrative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand narrative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/competitor-context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Competitor context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/brand-architecture-role/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand architecture role
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/brand-strategy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand strategy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/market-report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/verbal-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verbal identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verbal identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/verbal-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verbal style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/tone-of-voice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tone of voice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/dialogue-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dialogue style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/writing-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/naming-convention/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Naming convention
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/key-message/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Key message
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/tagline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tagline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/approved-term/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approved term
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/prohibited-term/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prohibited term
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/prompt-scaffold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prompt scaffold
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/visual-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visual identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/visual-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/logo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/colour-palette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colour palette
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/typography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Typography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/imagery-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Imagery style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/motion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/colour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/typeface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Typeface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/audio-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Audio identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/audio-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/audio-logo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio logo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/voice-signature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Voice signature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/pronunciation-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pronunciation guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/speech-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Speech style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/audio-cue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio cue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/pronunciation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pronunciation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/applications/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applications
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_7" id="__nav_3_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/campaign/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campaign
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/branded-category/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Branded category
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/toolkit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Toolkit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/campaign-strategy/" class="md-nav__link">
         
   
   
@@ -889,7 +2314,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/strategy-and-planning/persona-card/" class="md-nav__link">
+      <a href="entities/persona-card/" class="md-nav__link">
         
   
   
@@ -897,34 +2322,6 @@
     
   
     Persona card
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="entity-types/strategy-and-planning/benchmark-example/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Benchmark example
   
 
     
@@ -954,6 +2351,36 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -963,17 +2390,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_3" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_8" >
         
           
-          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/governance/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Marketing and messaging
+    Governance
   
 
     
@@ -981,19 +2409,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Marketing and messaging
+    Governance
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -1002,7 +2438,147 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/marketing-and-messaging/approved-example/" class="md-nav__link">
+      <a href="entities/policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Policy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/automation-rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automation rule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/standard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Standard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/benchmark-example/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benchmark example
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/approved-example/" class="md-nav__link">
         
   
   
@@ -1030,7 +2606,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/marketing-and-messaging/discouraged-example/" class="md-nav__link">
+      <a href="entities/discouraged-example/" class="md-nav__link">
         
   
   
@@ -1058,7 +2634,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/marketing-and-messaging/prohibited-example/" class="md-nav__link">
+      <a href="entities/prohibited-example/" class="md-nav__link">
         
   
   
@@ -1079,63 +2655,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Claims and disclosures
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Claims and disclosures
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
                 
   
@@ -1143,7 +2662,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/claims-and-disclosures/product-claim/" class="md-nav__link">
+      <a href="entities/product-claim/" class="md-nav__link">
         
   
   
@@ -1171,7 +2690,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/claims-and-disclosures/regulatory-disclosure/" class="md-nav__link">
+      <a href="entities/regulatory-disclosure/" class="md-nav__link">
         
   
   
@@ -1199,7 +2718,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/claims-and-disclosures/sustainability-statement/" class="md-nav__link">
+      <a href="entities/sustainability-statement/" class="md-nav__link">
         
   
   
@@ -1220,63 +2739,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Evidence and governance
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Evidence and governance
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
                 
   
@@ -1284,63 +2746,7 @@
   
   
     <li class="md-nav__item">
-      <a href="entity-types/evidence-and-governance/evidence-record/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Evidence record
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="entity-types/evidence-and-governance/audit-record/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Audit record
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="entity-types/evidence-and-governance/source-document/" class="md-nav__link">
+      <a href="entities/source-document/" class="md-nav__link">
         
   
   
@@ -1369,20 +2775,27 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
+              
+                
   
   
   
   
     
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1393,17 +2806,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_9" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/approvals/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Properties
+    Approvals
   
 
     
@@ -1411,22 +2825,259 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Properties
+    Approvals
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
               
+            
+              
                 
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/approval-decision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approval decision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/rule-exception/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rule exception
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/evidence-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evidence record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/audit-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="vocabulary/shared/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Shared
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entities/brand-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
   
   
   
@@ -1439,7 +3090,7 @@
   <span class="md-ellipsis">
     
   
-    All properties
+    Properties
   
 
     
@@ -1451,207 +3102,30 @@
     </li>
   
 
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/jsonLdSidecar/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
     
-  
-    JSON sidecar link
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/brand-and-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Brand & context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/expression/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Expression tokens
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/governance/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Governance & policy
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/product-and-category/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Product & category
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/runtime-and-campaign/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Runtime & campaigns
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="properties/cross-type/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shared properties
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
       
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="entity-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entity examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1663,6 +3137,16 @@
   
   
     
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1673,17 +3157,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    About
+    Reference
   
 
     
@@ -1694,12 +3178,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    About
+    Reference
   
 
           </label>
@@ -1712,14 +3196,70 @@
   
   
     <li class="md-nav__item">
-      <a href="about/" class="md-nav__link">
+      <a href="vocabulary/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    About Brando Schema
+    How to read BGV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    W3C standards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vocabulary/changes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Change history
   
 
     
@@ -1748,6 +3288,102 @@
     
   
     BGML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About BGV
   
 
     
@@ -1907,10 +3543,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#brando-schema-v13-governance-framework-for-ai-brands" class="md-nav__link">
+  <a href="#an-open-vocabulary-for-governing-brands-in-ai-systems" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Brando Schema v1.3 - Governance Framework for AI Brands
+        An open vocabulary for governing brands in AI systems
       
     </span>
   </a>
@@ -1918,10 +3554,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-brando-is" class="md-nav__link">
+  <a href="#why-brands-need-bgv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What Brando Is
+        Why brands need BGV
       
     </span>
   </a>
@@ -1929,10 +3565,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-new-v13-example-format" class="md-nav__link">
+  <a href="#from-guideline-to-policy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The New v1.3 Example Format
+        From guideline to policy
       
     </span>
   </a>
@@ -1940,71 +3576,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-it-works" class="md-nav__link">
+  <a href="#applying-policy-to-intent" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How It Works
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="How It Works">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-author-the-entity-as-a-document" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Author the entity as a document
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-store-the-triad-as-files" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Store the triad as files
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-serve-the-structured-content-to-systems" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Serve the structured content to systems
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-retrieve-and-apply-at-runtime" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. Retrieve and apply at runtime
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-brando-is-not" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What Brando Is Not
+        Applying policy to intent
       
     </span>
   </a>
@@ -2012,10 +3587,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#implementation" class="md-nav__link">
+  <a href="#what-bgv-does" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Implementation
+        What BGV does
       
     </span>
   </a>
@@ -2023,10 +3598,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-ibom-methodology" class="md-nav__link">
+  <a href="#what-this-site-is-for" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The IBOM Methodology
+        What this site is for
       
     </span>
   </a>
@@ -2034,10 +3609,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#contributing" class="md-nav__link">
+  <a href="#what-bgv-covers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Contributing
+        What BGV covers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#one-rule-two-forms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        One rule, two forms
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-names-fit-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the names fit together
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-use-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to use it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#read-more" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Read more
       
     </span>
   </a>
@@ -2048,18 +3667,7 @@
   <a href="#licence-trade-marks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Licence &amp; Trade Marks
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#getting-started" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting Started
+        Licence &amp; trade marks
       
     </span>
   </a>
@@ -2086,144 +3694,168 @@
   
 
 
-<h1 id="brando-schema-brand-as-code">Brando Schema - Brand-as-Code</h1>
-<h2 id="brando-schema-v13-governance-framework-for-ai-brands">Brando Schema v1.3 - Governance Framework for AI Brands</h2>
-<p><img src="/assets/images/4x/brando-schema@4x.webp" alt="Brando Schema: open vocabulary for brand identity, governance, and content guidelines" style="width: 100%; max-width: 960px; display: block; margin: 2rem auto;" /></p>
-<p>Brando is an open-source vocabulary for structuring brand identity, governance policies, and content guidelines in machine-readable formats. Using Brando Schema, brands can codify guidelines, policies, assets, and controls as machine-readable entities, then distribute them as portable <a href="bgml/">BGML (Brand Governance Markup Language)</a> knowledge packs: structured bundles of brand governance data that can move across systems. It enables AI systems and Large Language Models to retrieve and apply brand rules consistently across automated workflows.</p>
-<p>Published under Creative Commons Attribution 4.0 (CC BY 4.0) with W3C Royalty-Free Patent Policy protections, Brando extends Schema.org's Brand vocabulary to support structured brand representation across verbal identity, visual identity, audio branding, strategic positioning, governance, and approved assets.</p>
-<p><em>Brando Schema: open vocabulary for brand identity, governance, and content guidelines</em></p>
-<h2 id="what-brando-is">What Brando Is</h2>
-<p>An open vocabulary, not a platform, not software, not a service.</p>
-<p>Brando defines structured properties, relationships, controls, and references across the main parts of a governed brand system:</p>
+<h1 id="bgv-the-brand-governance-vocabulary">BGV: the Brand Governance Vocabulary</h1>
+<h2 id="an-open-vocabulary-for-governing-brands-in-ai-systems">An open vocabulary for governing brands in AI systems</h2>
+<p><a id="brando-schema-brand-as-code"></a><a id="brando-schema-v13-governance-framework-for-ai-brands"></a></p>
+<p>BGV is built to conform to World Wide Web Consortium (W3C) standards for publishing vocabularies: <a href="https://www.w3.org/TR/rdf11-concepts/">RDF</a>, <a href="https://www.w3.org/TR/skos-reference/">SKOS</a> and <a href="https://www.w3.org/TR/json-ld11/">JSON-LD</a>. We plan to propose a W3C Community Group, so that others can help shape it.</p>
+<h2 id="why-brands-need-bgv">Why brands need BGV</h2>
+<p class="bgv-lead"><strong>Brand guidelines leave questions open. Clear policy settles them. BGV gives that policy a structure people and software can share.</strong></p>
+<p>Most brand guidelines are PDFs, written for people. But people read the same page differently. They disagree, they get attached to their own view, and decisions stall.</p>
+<p>Now large language models (LLMs) stand between your brand and the people it speaks to. An LLM can often work out what someone wants from the conversation, however they put it. But with only a PDF to go on, it has to guess the rest. Is this a rule or a suggestion? Where does it apply? Who needs to approve the result?</p>
+<p>People have to settle those questions first. BGV then gives each answer its own place, in a form software can read.</p>
+<p>The <a href="https://modelcontextprotocol.io/">Model Context Protocol (MCP)</a> gives AI systems a standard way to reach brand guidance. The <a href="https://a2a-protocol.org/">Agent2Agent protocol (A2A)</a> lets AI agents work with each other. Neither tells them what brand guidance means.</p>
+<p>That matters more as agents hand work to one another. If one agent writes, another designs and a third checks, all three need to mean the same thing by "logo", "required" or "approved".</p>
+<h2 id="from-guideline-to-policy">From guideline to policy</h2>
+<p><strong>A brand guideline is written for people to interpret. A policy is written so people and AI can apply it.</strong> BGV gives you a structure for turning one into the other.</p>
+<table class="bgv-policy">
+  <thead>
+    <tr><th scope="col">The guideline says</th><th scope="col">The policy says</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>"Use natural, authentic photography."</td>
+      <td>
+        <ul>
+          <li>Use daylight, not studio flash.</li>
+          <li>Show people doing something real, not posing for the camera.</li>
+          <li>This covers the website and social media.</li>
+          <li>It's a rule, not a suggestion.</li>
+          <li>The brand team approves any exception.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The work is in taking out the ambiguity: what the words mean, where they apply, how strict they are and who decides. People agree those answers once and approve them. The result is a gold standard version of the policy that a person can read and an LLM can apply.</p>
+<p><a href="examples/photography-policy.json">See this policy in BGV</a>. The policy adopts a photography standard, which holds the two rules.</p>
+<div class="bgv-score">
+<dl>
+<div>
+<dt>61–77%</dt>
+<dd>right answers from made-up, messy brand guidelines</dd>
+</div>
+<div>
+<dt>89–100%</dt>
+<dd>right answers once they were turned into policy</dd>
+</div>
+</dl>
+<p>From 134 requests about two made-up brands, using two Claude models. The gain came from settling the questions the guidelines left open and writing the answers clearly. <a href="how-we-tested-it/">How we tested it</a></p>
+</div>
+<p>Keep the original guideline too, and <a href="properties/basedOn/">link the policy back to it</a>, so anyone can see where a rule came from.</p>
+<h2 id="applying-policy-to-intent">Applying policy to intent</h2>
+<p class="bgv-lead"><strong>An LLM is the mediator between your brand and the person using it. Clear policy lets it apply your rules to what that person wants to do. BGV gives that policy its structure.</strong></p>
+<p>Someone asks for a social post, a product claim or a reply to a customer. That's their intent, in their own words. With a clear policy to search, an LLM can tell which rules fit.</p>
+<p>When it isn't clear which rule fits, the LLM doesn't have to guess. It can ask the person a question, and keep asking until it knows enough. Then it can give advice, apply the rule or send the work for approval.</p>
+<p><strong>That creates a feedback loop.</strong> The questions an LLM has to ask show where the guidelines are unclear, so the brand team can improve them.</p>
+<p>This builds on the idea of a sticky policy: the rules can travel with the content, in the sidecar next to it. BGV supplies the language and structure, but it can't make a model follow the rules. Set up your AI tools to use it this way, and keep your <a href="vocabulary/approvals/">checks and approvals</a> in place.</p>
+<h2 id="what-bgv-does">What BGV does</h2>
+<p class="bgv-lead"><strong>BGV is the layer between your brand guidelines and the systems that use them. It records your settled rules in a form software can read.</strong></p>
+<p>BGV is an open vocabulary for describing brand identity, governance policies and content guidelines in a form machines can read. <a href="https://schema.org/Brand">Schema.org</a> describes a brand. BGV extends it to define one. With it, a brand can:</p>
 <ul>
-<li><strong>Core:</strong> identity, positioning, mission, values, and the main entities that describe what the brand is</li>
-<li><strong>Standards:</strong> policies, rules, controls, review workflows, and the structured guidance that governs brand use</li>
-<li><strong>Applications:</strong> campaigns, claims, disclosures, and operational documents used across live workflows</li>
-<li><strong>Design System:</strong> visual tokens, verbal patterns, design guidance, and linked system references</li>
-<li><strong>Assets:</strong> approved logos, templates, fonts, supporting materials, and source references</li>
+<li><strong>Codify its guidelines</strong> as policies, made of clear rules.</li>
+<li><strong>Assemble its standards</strong>, such as logo, colour and tone of voice, from those rules.</li>
+<li><strong>Build toolkits</strong> for social media, events or campaigns that draw on the same standards.</li>
+<li><strong>Connect its assets</strong> to the rules that govern them.</li>
 </ul>
-<p>These properties extend Schema.org's <code>Brand</code> type to make brand guidance machine-readable for AI systems.</p>
-<h2 id="the-new-v13-example-format">The New v1.3 Example Format</h2>
-<p>The current documentation now presents entity examples as coordinated code blocks rather than as isolated snippets.</p>
-<p>Each entity page shows the same example in three linked views:</p>
+<p><a href="how-to-use/#from-rules-to-a-toolkit">See how two logo rules become a standard, then a toolkit, and how work is approved</a>.</p>
+<p>An AI can read a clear policy page without BGV. BGV is for what the page can't do alone:</p>
 <ul>
-<li><strong>Markdown Body:</strong> the authored document content</li>
-<li><strong>YAML Frontmatter:</strong> the structured metadata for that same document</li>
-<li><strong>JSON Sidecar:</strong> the machine-readable representation linked to the document</li>
+<li><strong>Give every rule the same fields:</strong> how strict it is, where it applies, when it starts and who approved it.</li>
+<li><strong>Let software sort and check rules</strong> without asking an AI to interpret them.</li>
+<li><strong>Give different systems the same names</strong> for the same things.</li>
 </ul>
-<p>This makes it easier to understand how one governed document is expressed for human authors, reviewers, and AI systems at the same time.</p>
-<p>Across those example blocks, the documentation also makes five layers explicit:</p>
+<p>People keep the guidelines they can read, and AI systems get the same rules in a form they can apply. Package the rules once with <a href="bgml/">BGML</a>, then deliver them through MCP, share them between agents, or use them in your own systems.</p>
+<h2 id="what-this-site-is-for">What this site is for</h2>
+<p class="bgv-lead"><strong>This site is the reference point for BGV. It holds the definition of every entity and property, so people and AI systems can work from the same meaning.</strong></p>
+<p>Shared vocabularies are part of how the web works. W3C publishes standards for defining terms so that machines can read them, and BGV applies those standards to brand governance.</p>
+<p>Entities are the things a brand defines, and properties are the fields that define each one. <a href="getting-started/#how-bgv-fits-together">How BGV fits together</a> explains more.</p>
+<p>Each one also has an example and links to related ones. The same definitions are available as <a href="brandoVoc_v1.4.jsonld">structured data</a>. When a brand's rules use a BGV name, an AI system can look up what it means instead of guessing.</p>
+<p>BGV is published under Creative Commons Attribution 4.0 (CC BY 4.0), with W3C Royalty-Free Patent Policy protections.</p>
+<p><small>This is BGV v1.4, released on 19 December 2026. The version before it is <a href="brandoVoc_v1.3.jsonld">v1.3</a>.</small></p>
+<p class="bgv-actions"><a class="button primary" href="entities/">Browse the entities</a> <a class="button secondary" href="getting-started/">Get started</a></p>
+<p><a id="the-seven-groups"></a></p>
+<p><a id="the-seven-core-concepts"></a></p>
+<h2 id="what-bgv-covers">What BGV covers</h2>
+<p>Brand is the overarching harness that holds everything together. Strategy sets its direction. Verbal, visual and audio identity express it in what people read, see and hear.</p>
+<div class="bgv-groups">
 <ul>
-<li><strong>Entities:</strong> the governed documents and related brand objects being described, such as reports, claims, disclosures, examples, evidence records, and source documents</li>
-<li><strong>Properties:</strong> the structured attributes carried by the entity</li>
-<li><strong>Relationships:</strong> the links to other entities, policies, prompts, products, or tokens</li>
-<li><strong>Controls:</strong> the rules that define what is required, reviewed, escalated, discouraged, or prohibited</li>
-<li><strong>References:</strong> the supporting evidence, examples, source documents, and audit materials connected to the entity</li>
+<li><strong><a href="entities/brand/">Brand</a></strong><br>Who we are, what we stand for and our mission. A brand is a suite of concepts compressed into a dataset, and a shortcut to trust.</li>
+<li><strong><a href="vocabulary/strategy/">Strategy</a></strong><br>Where we're going</li>
+<li class="bgv-core"><strong><a href="vocabulary/verbal-identity/">Verbal identity</a></strong><br>How we speak</li>
+<li class="bgv-core"><strong><a href="vocabulary/visual-identity/">Visual identity</a></strong><br>How we look</li>
+<li class="bgv-core"><strong><a href="vocabulary/audio-identity/">Audio identity</a></strong><br>How we sound</li>
+<li><strong><a href="vocabulary/applications/">Applications</a></strong><br>How it's applied</li>
+<li><strong><a href="vocabulary/governance/">Governance</a></strong><br>How it's controlled</li>
+<li><strong><a href="vocabulary/approvals/">Approvals</a></strong><br>How it's checked</li>
 </ul>
-<p>The result is that the site no longer shows code as disconnected syntax examples. It shows one complete document pattern rendered consistently across the three formats.</p>
-<h2 id="how-it-works">How It Works</h2>
-<h3 id="1-author-the-entity-as-a-document">1. Author the entity as a document</h3>
-<p>Teams create a governed entity as one coordinated document triad pattern:</p>
-<ul>
-<li>Markdown body for the authored content</li>
-<li>YAML frontmatter for the structured metadata</li>
-<li>JSON sidecar for the machine-readable representation</li>
-</ul>
-<p>The three representations describe the same entity, not three unrelated files.</p>
-<p>Example:</p>
+</div>
+<h2 id="one-rule-two-forms">One rule, two forms</h2>
+<p>A <a href="entities/rule/">rule</a> is one instruction that work can be checked against. Here is the first rule from the photography policy above.</p>
+<p>A person reads it in a document:</p>
+<div class="highlight"><pre><span></span><code><span class="gu">## Daylight in photographs</span>
+
+Use daylight, not studio flash.
+
+This is a rule, not a suggestion. It covers the website and social media, from 2 February 2026. The brand team approves any exception.
+
+Why: daylight looks natural. Flash makes a workplace look like a studio.
+</code></pre></div>
+<p>An AI tool reads the same rule in a BGV JSON sidecar, a small file kept beside the document:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;@context&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;schema&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://schema.org/&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;brando&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://brandoschema.com/&quot;</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;@id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/brands/abc-example-inc/reports/workflow-automation-market-review-2026&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;@type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;brando:MarketReport&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;schema:name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ABC Example Inc workflow automation market review 2026&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;brando:jsonLdSidecar&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/brands/abc-example-inc/reports/workflow-automation-market-review-2026.json&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;brando:properties&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;brand&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ABC Example Inc&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;dataSource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Analyst desk research and approved internal notes&quot;</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;brando:controls&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;required&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Cite approved market sources only&quot;</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">"@context"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://brandoschema.com/context-v1.4.jsonld"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/photo-daylight"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Daylight in photographs"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Use daylight, not studio flash."</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"governance.governs"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/styles/visual/photography"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"applications.channel"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"website"</span><span class="p">,</span><span class="w"> </span><span class="s2">"social media"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-02-02"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Daylight looks natural. Flash makes a workplace look like a studio."</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Brand team"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"brand"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ABC Example Inc"</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<h3 id="2-store-the-triad-as-files">2. Store the triad as files</h3>
-<p>The document body, frontmatter, and sidecar can live in a version-controlled repository. That keeps authorship, review, and publishing portable and implementation-agnostic.</p>
-<h3 id="3-serve-the-structured-content-to-systems">3. Serve the structured content to systems</h3>
-<p>Organisations can expose these files through retrieval layers such as:</p>
+<p>Both forms say the same thing. The sidecar gives each part of the rule its own name. <a href="vocabulary/#names">How BGV names work</a></p>
+<p>The <a href="examples/photography-policy.json">full policy</a> also records who approved the rule, and when.</p>
+<h2 id="how-the-names-fit-together">How the names fit together</h2>
 <ul>
-<li>RAG pipelines</li>
-<li>MCP servers</li>
-<li>APIs</li>
-<li>CMS and publishing workflows</li>
+<li><strong>BGV</strong> is the vocabulary: the entities and properties, and what they mean.</li>
+<li><strong>Brando Schema</strong> is the schema built on BGV. It covers verbal, visual and audio identity, strategic positioning, governance and approved assets.</li>
+<li><strong><a href="bgml/">BGML</a></strong>, Brand Governance Markup Language, is the package that carries it between systems.</li>
 </ul>
-<h3 id="4-retrieve-and-apply-at-runtime">4. Retrieve and apply at runtime</h3>
-<p>LLMs, agents, and content workflows can retrieve the structured entity data and apply:</p>
+<p><img src="/assets/images/4x/brando-schema@4x.webp" alt="Brando Schema: open vocabulary for brand identity, governance, and content guidelines" style="width: 100%; max-width: 960px; display: block; margin: 2rem auto;" /></p>
+<p><a id="how-it-works"></a></p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li><span id="1-author-the-entity-as-a-document"></span><strong>Write it.</strong> Write the rule in a Markdown file, with the main facts in front matter at the top, and put a BGV JSON sidecar beside it.</li>
+<li><span id="2-store-the-triad-as-files"></span><strong>Store it.</strong> Keep the files together, with a record of each change.</li>
+<li><span id="3-serve-the-structured-content-to-systems"></span><strong>Serve it.</strong> Make the files available to AI tools through search, an API or an MCP server, or pass them from one agent to another.</li>
+<li><span id="4-retrieve-and-apply-at-runtime"></span><strong>Apply it.</strong> The tool looks up the rule that fits the task and follows it.</li>
+</ol>
+<p>For example, a design agent for ABC Example Inc chooses a photograph for a social post and hands it to a checking agent, along with the BGV JSON sidecar shown above. Both agents read the same rule, so the checker can flag a photograph lit with studio flash before a customer sees it.</p>
+<p>BGV works alongside MCP and A2A. It isn't part of either, and there is no ready-made A2A integration yet.</p>
+<p><a href="build-your-own-dataset/">Build your brand dataset</a> takes you or your AI tool through it step by step. Use the lists of <a href="entities/">entities</a> and <a href="properties/">properties</a>, and v1.4 as <a href="brandoVoc_v1.4.jsonld">JSON-LD</a> or <a href="brandoVoc_v1.4.ttl">Turtle</a>.</p>
+<p>Something missing? You can <a href="build-your-own-dataset/#add-your-own">add your own</a>.</p>
+<p><a href="how-to-use/#how-it-works">See how to store, serve and apply it</a></p>
+<h2 id="read-more">Read more</h2>
 <ul>
-<li>properties</li>
-<li>relationships</li>
-<li>controls</li>
-<li>references</li>
+<li><span id="what-brando-is"></span><a href="about/#what-brando-is">What BGV is</a></li>
+<li><span id="what-brando-is-not"></span><a href="about/#what-brando-is-not">What BGV is not</a></li>
+<li><span id="the-new-v13-example-format"></span><a href="getting-started/#how-it-works">How the two files work</a></li>
+<li><span id="implementation"></span><a href="how-to-use/#implementation">Ways to implement it</a></li>
+<li><span id="the-ibom-methodology"></span><a href="about/#the-ibom-methodology">The IBOM methodology</a></li>
+<li><span id="contributing"></span><a href="about/#contributing">Extending BGV</a></li>
+<li><span id="getting-started"></span><a href="getting-started/">Getting started</a></li>
 </ul>
-<p>No vendor lock-in. The schema is open. The files are portable. Implementation is up to you.</p>
-<h2 id="what-brando-is-not">What Brando Is Not</h2>
-<ul>
-<li>Not a platform, it's a data vocabulary</li>
-<li>Not software, it's a schema specification</li>
-<li>Not a service, it's a standard anyone can implement</li>
-<li>Not proprietary, it's CC BY 4.0 open source</li>
-</ul>
-<p>Think of it like:</p>
-<ul>
-<li>Schema.org for product data</li>
-<li>OpenAPI for API specifications</li>
-<li>BPMN for process diagrams</li>
-</ul>
-<p>Brando is for brand policies.</p>
-<h2 id="implementation">Implementation</h2>
-<p>Organisations implement Brando-structured brand data in different ways.</p>
-<p>Common patterns:</p>
-<ul>
-<li>File-based RAG retrieval with Markdown and YAML policies in Git</li>
-<li>MCP servers exposing brand policies to Claude or ChatGPT</li>
-<li>Custom APIs serving JSON-LD brand data to applications</li>
-<li>CMS integrations for content governance</li>
-</ul>
-<p>Infrastructure choices:</p>
-<ul>
-<li>Self-hosted with DigitalOcean, AWS, Azure, or on-prem</li>
-<li>Managed services using any RAG platform, vector database, or CMS</li>
-<li>Hybrid setups such as Git plus CDN for static policies</li>
-</ul>
-<p>Brando is infrastructure-agnostic, use whatever stack works for you.</p>
-<p><a href="partner/">Talk to us about implementation</a></p>
-<h2 id="the-ibom-methodology">The IBOM Methodology</h2>
-<p>Intelligent Brand Operating Model (IBOM) is Advanced Analytica's proprietary consulting methodology for applying Brando Schema to client brand systems.</p>
-<p>IBOM covers:</p>
-<ul>
-<li>Brand discovery and assessment</li>
-<li>Policy codification and structured data engineering</li>
-<li>Implementation architecture and deployment</li>
-<li>Governance frameworks and assurance</li>
-</ul>
-<p>IBOM does not equal Brando Schema.</p>
-<ul>
-<li>The schema is open source</li>
-<li>The methodology is Advanced Analytica's consulting IP</li>
-</ul>
-<p>Organisations can:</p>
-<ul>
-<li>Use Brando Schema without IBOM through self-implementation</li>
-<li>Engage Advanced Analytica for IBOM consulting services</li>
-<li>Build their own methodologies around the open schema</li>
-</ul>
-<p><a href="partner/">Learn more about IBOM consulting</a></p>
-<h2 id="contributing">Contributing</h2>
-<p>Brando is developed through an open contribution process. New properties are proposed and reviewed by contributors including brand strategists, AI governance practitioners, and semantic web architects.</p>
-<p>See <a href="https://github.com/JonathanBowker/brandoschema/issues">GitHub Issues</a> for proposal and review discussions.</p>
-<h2 id="licence-trade-marks">Licence &amp; Trade Marks</h2>
+<h2 id="licence-trade-marks">Licence &amp; trade marks</h2>
 <p>Schema licence:</p>
 <ul>
 <li>Creative Commons Attribution 4.0 International (CC BY 4.0)</li>
@@ -2234,14 +3866,6 @@
 <li><code>Brando</code>, <code>IBOM</code>, and <code>QWIKI</code> are trade marks of Advanced Analytica Limited</li>
 <li>Schema licence does not grant trade mark rights</li>
 <li>See <a href="terms/">Terms</a> for complete details</li>
-</ul>
-<h2 id="getting-started">Getting Started</h2>
-<ul>
-<li><a href="properties/">Properties Reference</a></li>
-<li><a href="entity-types/">Entity Types and examples</a></li>
-<li><a href="getting-started-jsonld/">JSON Quickstart</a></li>
-<li><a href="getting-started-yaml/">YAML Profile Guide</a></li>
-<li><a href="getting-started-markdown/">Markdown Quickstart</a></li>
 </ul>
 
 
@@ -2279,7 +3903,7 @@
   &bull;
   <a href=".">Brandoschema.com</a>
   &bull;
-  V1.3 | 22-04-2026
+  V1.4 | 19-12-2026
 </div>
       
     </div>
@@ -2295,14 +3919,12 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["content.code.copy", "content.code.wrap", "content.headings.anchor", "header.autohide", "navigation.expand"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["content.code.copy", "content.code.wrap", "content.headings.anchor", "header.autohide", "navigation.expand", "navigation.indexes"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
       
         <script src="js/nav-depth.js"></script>
-      
-        <script src="js/smooth-scroll.js"></script>
       
         <script src="https://d3js.org/d3.v7.min.js"></script>
       

@@ -1,0 +1,289 @@
+/* BGV theme: black and white, larger type. Loaded last, so colour can be added here later. */
+:root { --bgv-black: #111; } /* header and footer, in both modes */
+:root,
+[data-md-color-scheme="default"] {
+  --bgv-ink: #111;
+  --bgv-paper: #fff;
+  --bgv-soft: #f4f4f4;
+  --bgv-line: #d4d4d4;
+  --bgv-muted: #555;
+}
+[data-md-color-scheme="slate"] {
+  --bgv-ink: #f5f5f5;
+  --bgv-paper: #111;
+  --bgv-soft: #1e1e1e;
+  --bgv-line: #444;
+  --bgv-muted: #b5b5b5;
+}
+[data-md-color-scheme] {
+  --md-primary-fg-color: var(--bgv-paper);
+  --md-primary-fg-color--dark: var(--bgv-black);
+  --md-primary-bg-color: var(--bgv-ink);
+  --md-primary-bg-color--light: var(--bgv-muted);
+  --md-accent-fg-color: var(--bgv-ink);
+  --md-accent-fg-color--transparent: var(--bgv-soft);
+  --md-typeset-a-color: var(--bgv-ink);
+  --md-default-bg-color: var(--bgv-paper);
+  --md-default-fg-color: var(--bgv-ink);
+  --md-default-fg-color--light: var(--bgv-muted);
+  --md-default-fg-color--lighter: var(--bgv-muted);
+  --md-default-fg-color--lightest: var(--bgv-line);
+  --md-typeset-color: var(--bgv-ink);
+  --md-typeset-table-color: var(--bgv-line);
+  --md-typeset-mark-color: var(--bgv-line);
+  --md-code-bg-color: var(--bgv-soft);
+  --md-code-bg-color--light: var(--bgv-soft);
+  --md-code-bg-color--lighter: var(--bgv-soft);
+  --md-code-fg-color: var(--bgv-ink);
+  --md-code-hl-string-color: var(--bgv-muted);
+  --md-code-hl-keyword-color: var(--bgv-ink);
+  --md-code-hl-name-color: var(--bgv-ink);
+  --md-code-hl-number-color: var(--bgv-ink);
+  --md-code-hl-constant-color: var(--bgv-ink);
+  --md-code-hl-function-color: var(--bgv-ink);
+  --md-code-hl-special-color: var(--bgv-ink);
+  --md-code-hl-comment-color: var(--bgv-muted);
+  --md-code-hl-operator-color: var(--bgv-muted);
+  --md-code-hl-punctuation-color: var(--bgv-muted);
+  --md-code-hl-variable-color: var(--bgv-ink);
+}
+
+/* Layout: a wider page, with line length capped so text stays readable */
+.md-grid { max-width: 68rem; }
+.md-typeset :is(p, ul, ol, blockquote) { max-width: 40rem; }
+.md-typeset p:has(> img) { max-width: none; }
+
+/* Type: body text is 19px */
+.md-typeset { font-size: 0.95rem; line-height: 1.65; }
+.md-typeset h1 { margin-bottom: 0.6em; font-size: 2.3rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: var(--bgv-ink); }
+.md-typeset h2 { margin: 2.2em 0 0.7em; font-size: 1.55rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.md-typeset h3 { font-size: 1.2rem; font-weight: 700; }
+.md-typeset h4 { font-size: 1rem; font-weight: 700; }
+.md-typeset code, .md-typeset pre > code { font-size: 0.82rem; }
+.md-nav { font-size: 0.8rem; }
+.md-header__title { font-size: 1rem; font-weight: 700; }
+/* An h2 straight after the title reads as a subtitle */
+.md-typeset h1 + h2 { margin-top: 0; font-size: 1.55rem; font-weight: 400; color: var(--bgv-muted); }
+/* Code names used as headings look like headings, not chips */
+.md-typeset :is(h1, h2, h3, h4) code { padding: 0; background: none; font-size: 0.88em; letter-spacing: -0.03em; overflow-wrap: break-word; }
+/* The space above a section heading is enough, so drop the rule before it */
+.md-typeset hr { margin: 2.5rem 0; border-color: var(--bgv-line); }
+.md-typeset hr:has(+ h2) { display: none; }
+@media screen and (max-width: 44.984375em) {
+  .md-typeset h1 { font-size: 1.9rem; }
+  .md-typeset h1 code { font-size: 1.4rem; } /* most property names then fit on one line */
+  .md-typeset h2 { font-size: 1.4rem; }
+  .md-typeset h1 + h2 { font-size: 1.2rem; }
+}
+
+/* Header and footer */
+/* Black in both modes, because the logo is white */
+.md-header { background: var(--bgv-black); color: #fff; border-bottom: 1px solid #333; box-shadow: none !important; }
+@media screen and (min-width: 60em) {
+  .md-header .md-search__form { background: #333; }
+  .md-header .md-search__input, .md-header .md-search__input + .md-search__icon { color: #fff; }
+  .md-header .md-search__input::placeholder { color: #ccc; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__input { color: #fff; }
+}
+.md-header__button.md-logo img { filter: grayscale(1); }
+.md-footer, .md-footer-meta, .md-footer-meta__inner { background: var(--bgv-black) !important; }
+.custom-footer { font-size: 0.85rem; }
+.md-footer-meta { border-top: 1px solid #333; }
+.md-nav__source { color: #fff; }
+.md-typeset .custom-footer a, .custom-footer a { color: #fff; text-decoration: underline; }
+
+/* Links and navigation */
+a { color: inherit; }
+.md-typeset a:not(.button):not(.headerlink) { text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+.md-typeset a:not(.button):hover { text-decoration-thickness: 2px; }
+/* Custom.css sets these two states with !important */
+.md-nav__link--active, .md-nav__link:hover, .md-nav__link:focus { color: var(--bgv-ink) !important; }
+/* Underline only, so the menu doesn't shift when hovered */
+.md-nav__link:not(.md-nav__link--active):hover, .md-nav__link:not(.md-nav__link--active):focus { font-weight: inherit !important; }
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__title { display: none; } /* repeats the header */
+  .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link { font-weight: 700; }
+  .md-nav--primary > .md-nav__list > .md-nav__item--nested { margin-top: 1rem; }
+  .md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav__link { margin-top: 0; }
+}
+/* Visible keyboard focus everywhere */
+:is(a, button, summary, label, input, [tabindex]):focus-visible { outline: 2px solid var(--bgv-ink); outline-offset: 2px; }
+.md-header :focus-visible, .md-footer :focus-visible { outline-color: #fff; }
+
+/* Images */
+.md-typeset img { filter: grayscale(1); }
+
+/* One guideline beside the policy it becomes. The two stay side by side on a phone */
+.md-typeset .bgv-policy { width: 100%; margin: 1.5rem 0; border-collapse: collapse; table-layout: fixed; font-size: 0.9rem; line-height: 1.5; }
+.md-typeset .bgv-policy tr > :is(th, td) { width: auto; padding: 0.65rem 0; border: 0; border-bottom: 1px solid var(--bgv-line); text-align: left; vertical-align: top; white-space: normal; }
+.md-typeset .bgv-policy tr > th { border-bottom: 2px solid var(--bgv-ink); background: none; }
+.md-typeset .bgv-policy tr > :is(th, td):first-child { width: 38%; padding-right: 1.2rem; }
+.md-typeset .bgv-policy tr > :nth-child(2):not(:last-child) { padding-right: 0.8rem; }
+.md-typeset .bgv-policy ul { margin: 0; padding: 0; list-style: none; }
+.md-typeset .bgv-policy ul li { margin: 0 0 0.5rem; }
+.md-typeset .bgv-policy ul li:last-child { margin-bottom: 0; }
+
+/* Two test scores side by side, with how they were measured underneath */
+.md-typeset .bgv-score { margin: 1.8rem 0; padding: 1rem 0; border: solid var(--bgv-line); border-width: 1px 0; }
+.md-typeset .bgv-score dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 0; }
+.md-typeset .bgv-score dt { font-size: 1.6rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.md-typeset .bgv-score dd { margin: 0.3rem 0 0; font-size: 0.9rem; line-height: 1.4; }
+.md-typeset .bgv-score p { margin: 0.9rem 0 0; font-size: 0.8rem; line-height: 1.5; }
+
+/* Tables: open layout with hairlines. A name moves to a new line whole if it fits there.
+   If it is wider than its column, it wraps after a dot, underscore or colon (see breakable in
+   scripts/mkdocs_hooks.py). scripts/check_layout.mjs checks that no text leaves its cell. */
+.md-typeset .md-typeset__scrollwrap { margin: 1.2em 0 2em; }
+.md-typeset .md-typeset__table { display: block; margin: 0; padding: 0; }
+.md-typeset table:not([class]) { display: table; width: 100%; max-width: none; border: 0; border-radius: 0; background: none; box-shadow: none; font-size: 0.85rem; line-height: 1.5; }
+.md-typeset table:not([class]) th { min-width: 0; padding: 0.5rem 1.2rem 0.5rem 0; border-bottom: 2px solid var(--bgv-ink); background: none; color: var(--bgv-ink); font-weight: 700; }
+.md-typeset table:not([class]) td { padding: 0.65rem 1.2rem 0.65rem 0; border-top: 0; border-bottom: 1px solid var(--bgv-line); }
+.md-typeset table:not([class]) tbody tr:hover { background: none; box-shadow: none; }
+.md-typeset table:not([class]) :is(th, td):last-child { width: auto; padding-right: 0; white-space: normal; }
+.md-typeset table:not([class]) td code { padding: 0; background: none; font-size: 0.8rem; }
+.md-typeset table:not([class]) :is(td, th) :is(code, .bgv-name) { display: inline-block; max-width: 100%; white-space: normal; overflow-wrap: break-word; vertical-align: top; }
+.md-typeset table:not([class]) a > :is(code, .bgv-name) { text-decoration: inherit; } /* inline-block drops the link underline */
+/* Field and value tables: a long web address may wrap anywhere */
+.md-typeset table:not([class]) td:nth-child(2):last-child code { white-space: normal; overflow-wrap: anywhere; }
+/* Phones: up to five columns, each row becomes a short stacked entry */
+@media screen and (max-width: 44.984375em) {
+  .md-typeset table:not([class]) th:first-child:nth-last-child(-n + 5),
+  .md-typeset table:not([class]) th:first-child:nth-last-child(-n + 5) ~ th { display: none; }
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5),
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5) ~ td { display: block; width: auto; padding: 0.15rem 0; border: 0; white-space: normal; }
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5) { padding-top: 0.8rem; border-top: 1px solid var(--bgv-line); font-weight: 700; }
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5) ~ td:last-child { padding-bottom: 0.8rem; }
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5) code,
+  .md-typeset table:not([class]) td:first-child:nth-last-child(-n + 5) ~ td code { white-space: normal; overflow-wrap: anywhere; }
+}
+
+/* Homepage: lead paragraph and the two main links */
+.md-typeset .bgv-lead { max-width: 36rem; margin: 1.2rem 0 1.6rem; font-size: 1.2rem; line-height: 1.5; }
+.md-typeset .bgv-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 0 0 2.5rem; }
+.md-typeset .bgv-actions .button { font-size: 0.95rem; padding: 0.7em 1.4em; border: 1px solid var(--bgv-ink); }
+.md-typeset .bgv-actions .button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Buttons and forms */
+.button { border-radius: 4px; box-shadow: none; }
+.button:active, .button:focus { outline-color: var(--bgv-ink); }
+.button.primary, .button.primary:hover, .button.primary:focus { background: var(--bgv-ink); color: var(--bgv-paper) !important; }
+.button.secondary, .button.secondary:hover, .button.secondary:focus { background: var(--bgv-paper); color: var(--bgv-ink) !important; border: 1px solid var(--bgv-ink); }
+.lead-form { background: var(--bgv-soft); border-radius: 4px; box-shadow: none; }
+.lead-form input, .lead-form textarea { border-color: #767676; color: #111; }
+.lead-form label { color: var(--bgv-ink); }
+.lead-form input:focus, .lead-form textarea:focus { border-color: var(--bgv-ink); outline-color: var(--bgv-ink); }
+.modal { background: rgba(0, 0, 0, 0.85); }
+.modal-content, .btn-close, .btn-close:hover { color: #111; }
+
+/* Examples */
+.entity-example__heading { color: var(--bgv-ink); }
+.entity-example__icon::before, .entity-example__icon::after { border-color: var(--bgv-ink); }
+.entity-example__icon::after { background: var(--bgv-paper); }
+/* Hidden visually, not removed, so the tabs work from the keyboard */
+.entity-example-tabs { position: relative; }
+.entity-example-tabs input[type="radio"] { display: block; position: absolute; opacity: 0; pointer-events: none; }
+.entity-example-tabs__labels { border-color: var(--bgv-line); }
+.entity-example__label, .entity-example-tabs__labels label { font-size: 0.9rem; }
+.entity-example-tabs__labels label, .entity-example-tabs__labels label:hover { color: var(--bgv-muted); }
+#tab-markdown:checked ~ .entity-example-tabs__labels label[for="tab-markdown"],
+#tab-json:checked ~ .entity-example-tabs__labels label[for="tab-json"] { color: var(--bgv-ink); border-bottom-color: var(--bgv-ink); }
+
+#tab-markdown:focus-visible ~ .entity-example-tabs__labels label[for="tab-markdown"],
+#tab-json:focus-visible ~ .entity-example-tabs__labels label[for="tab-json"] { outline: 2px solid var(--bgv-ink); outline-offset: 2px; }
+@media screen and (max-width: 44.984375em) {
+  .entity-example-tabs__labels { gap: 1.2rem; }
+}
+
+/* Vocabulary map */
+.node circle[style*="purple"] { fill: #777 !important; } /* linked_map.js sets purple inline */
+.node circle { stroke: #111; }
+.node:hover circle { fill: #ddd; }
+.node text { fill: var(--bgv-ink); }
+.tooltip a { color: #111; }
+
+/* Vocabulary: group cards. Brand across the top, the three core groups, then the rest in threes. */
+.md-typeset .bgv-groups ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto; grid-auto-rows: 1fr; gap: 0.8rem; max-width: none; margin: 1.5rem 0 2.5rem; padding: 0; list-style: none; }
+.md-typeset .bgv-groups ul li { position: relative; margin: 0; padding: 1rem 1.1rem 1.1rem; border: 1px solid var(--bgv-line); border-radius: 4px; color: var(--bgv-muted); font-size: 0.9rem; line-height: 1.5; }
+.md-typeset .bgv-groups ul li:nth-child(-n + 2) { grid-column: 1 / -1; }
+.md-typeset .bgv-groups ul li + li { text-wrap: balance; } /* no single word on its own line */
+.md-typeset .bgv-groups ul li.bgv-core { border-color: var(--bgv-ink); background: var(--bgv-ink); color: var(--bgv-paper); }
+.md-typeset .bgv-groups strong { display: block; margin-bottom: 0.3rem; color: var(--bgv-ink); font-size: 1.15rem; line-height: 1.25; }
+.md-typeset .bgv-groups strong + br { display: none; }
+.md-typeset .bgv-groups .bgv-core strong, .md-typeset .bgv-groups strong a { color: inherit; }
+.md-typeset .bgv-groups strong a::after { content: ""; position: absolute; inset: 0; } /* whole card is the link */
+.md-typeset .bgv-groups ul li:hover { border-color: var(--bgv-ink); }
+.md-typeset .bgv-groups li:has(:focus-visible) { outline: 2px solid var(--bgv-ink); outline-offset: 3px; }
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .bgv-groups ul { grid-template-columns: 1fr; }
+}
+
+/* Lists of classes and properties. Wide screens: the name has its own line, because names run to 26 characters,
+   with the expected value and the description below. Two-column lists stay side by side */
+@media screen and (min-width: 45em) {
+  .md-typeset .bgv-properties table:not([class]),
+  .md-typeset .bgv-properties :is(thead, tbody) { display: block; }
+  .md-typeset .bgv-properties tr { display: grid; grid-template-columns: 14rem 9rem minmax(0, 1fr); gap: 0.2rem 1.2rem; padding: 0.6rem 0; border-bottom: 1px solid var(--bgv-line); }
+  .md-typeset .bgv-properties thead tr { padding: 0.5rem 0; border-bottom: 2px solid var(--bgv-ink); }
+  .md-typeset .bgv-properties table:not([class]) :is(th, td) { width: auto; min-width: 0; padding: 0; border: 0; overflow-wrap: anywhere; }
+  .md-typeset .bgv-properties table:not([class]) td:nth-child(2) { color: var(--bgv-muted); }
+  .md-typeset .bgv-properties table:not([class]) th[colspan] { grid-column: 1 / -1; }
+  .md-typeset .bgv-classes table:not([class]) { table-layout: fixed; }
+  .md-typeset .bgv-classes table:not([class]) th:first-child { width: 10rem; }
+  .md-typeset .bgv-classes table:not([class]) th:nth-child(2) { width: 12.5rem; }
+}
+.md-typeset :is(.bgv-properties, .bgv-classes) td:first-child { font-weight: 700; }
+/* "Properties from ..." starts the ones that come from a broader class */
+.md-typeset .bgv-properties table:not([class]) tbody th[colspan] { display: block; padding: 0.9rem 0 0.2rem; border: 0; font-size: 0.95rem; text-align: left; }
+.md-typeset .bgv-letters p { display: flex; flex-wrap: wrap; gap: 0.2rem 0.3rem; max-width: none; margin: 1.5rem 0; }
+.md-typeset .bgv-letters a { min-width: 1.9rem; padding: 0.15rem 0.4rem; border: 1px solid var(--bgv-line); border-radius: 3px; text-align: center; }
+.md-typeset .bgv-letters a:hover { border-color: var(--bgv-ink); }
+/* Long lists of links, such as the classes a property is used on */
+.md-typeset .bgv-columns ul { columns: 13rem auto; max-width: none; }
+.md-typeset .bgv-columns li { break-inside: avoid; }
+/* The heading a class or property is under */
+.md-typeset a.bgv-label:not(.button) { display: inline-block; padding: 0 0.5em; border: 1px solid var(--bgv-line); border-radius: 3px; color: var(--bgv-muted); font-size: 0.75rem; line-height: 1.6; text-decoration: none; }
+.md-typeset a.bgv-label:hover { border-color: var(--bgv-ink); color: var(--bgv-ink); }
+.md-typeset .bgv-key { margin-right: 0.5rem; }
+.md-typeset h1:has(+ p > :is(.bgv-label, .bgv-key)) { margin-bottom: 0.3em; }
+
+/* The remaining details of a class or property */
+.md-typeset .bgv-details thead { display: none; }
+.md-typeset .bgv-details table:not([class]) td:first-child { color: var(--bgv-muted); font-weight: 400; }
+@media screen and (min-width: 45em) {
+  .md-typeset .bgv-details table:not([class]) td { padding-top: 0.45rem; padding-bottom: 0.45rem; }
+  .md-typeset .bgv-details table:not([class]) td:first-child { width: 9.5rem; min-width: 9.5rem; }
+  .md-typeset .bgv-details table:not([class]) tbody tr:first-child td { border-top: 1px solid var(--bgv-line); }
+}
+
+/* Where a class or property sits */
+.md-typeset .bgv-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 0.5rem; max-width: none; margin: 0 0 1.2rem; padding: 0; list-style: none; font-size: 0.85rem; }
+.md-typeset .bgv-crumbs ol li { margin: 0; }
+.md-typeset .bgv-crumbs li + li::before { content: "›"; content: "›" / ""; margin-right: 0.5rem; color: var(--bgv-muted); }
+.md-typeset .bgv-crumbs code { padding: 0; background: none; overflow-wrap: break-word; }
+/* Full names in the menu: smaller, and they wrap after a dot or underscore instead of being cut off */
+.md-nav__link .md-ellipsis { overflow: visible; white-space: normal; }
+.md-nav__link .bgv-name { font-size: 0.72rem; overflow-wrap: anywhere; }
+/* The heading in the menu that holds the open page */
+.md-nav__item--active.md-nav__item--nested > :is(label.md-nav__link, .md-nav__container > a) { font-weight: 700; }
+/* The menu item for Properties, while one of its pages is open */
+.md-nav__item--active:not(.md-nav__item--nested) > .md-nav__link { color: var(--bgv-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Arriving at one row of a table: mark it, and keep it clear of the header */
+.md-typeset td a[id] { scroll-margin-top: 6rem; }
+.md-typeset tr:has(:target) { background: var(--bgv-soft); box-shadow: inset 4px 0 0 var(--bgv-ink); }
+.md-typeset tr:has(:target) td:first-child { font-weight: 700; }
+@media screen and (min-width: 45em) {
+  .md-typeset .bgv-properties tr:has(:target) td:first-child { padding-left: 0.8rem; }
+}
+@media screen and (max-width: 44.984375em) {
+  .md-typeset table:not([class]) tr:has(:target) td:nth-child(n) { padding-left: 0.8rem; }
+}
+
+/* Vocabulary: status badge and note */
+.md-typeset .bgv-status { display: inline-block; padding: 0 0.45em; border: 1px solid var(--bgv-muted); border-radius: 3px; color: var(--bgv-ink); font-size: 0.75rem; font-weight: 500; line-height: 1.5; letter-spacing: 0; white-space: nowrap; vertical-align: 0.1em; }
+.md-typeset .bgv-note { max-width: 40rem; margin: 1.2rem 0; padding: 0.7rem 1rem; border: 1px solid var(--bgv-line); border-radius: 4px; font-size: 0.85rem; }
+.md-typeset .bgv-note > :first-child { margin-top: 0; }
+.md-typeset .bgv-note > :last-child { margin-bottom: 0; }
+
+/* In a list, the Draft label sits under the name, so a long name keeps the whole column */
+.md-typeset td .bgv-status { display: block; width: max-content; margin-top: 0.3em; }

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Brando Schema is the documentation site for document-based entity types authored as a Markdown, YAML, and JSON triad.">
+        <meta name="description" content="An open vocabulary for governing brands in AI systems. BGV is the vocabulary behind Brando Schema.">
       
       
         <meta name="author" content="Jonathan Bowker">
@@ -15,10 +15,6 @@
         <link rel="canonical" href="https://brandoschema.com/entity-types/claims-and-disclosures/product-claim/">
       
       
-        <link rel="prev" href="../../marketing-and-messaging/prohibited-example/">
-      
-      
-        <link rel="next" href="../regulatory-disclosure/">
       
       
         
@@ -30,7 +26,7 @@
     
   <title>
     
-      Brando – Brand-as-Code
+      Product claim - BGV – Brand Governance Vocabulary
     
   </title>
 
@@ -61,6 +57,8 @@
     
       <link rel="stylesheet" href="../../../css/styles.css">
     
+      <link rel="stylesheet" href="../../../css/bgv.css">
+    
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -79,6 +77,7 @@
     
   
 
+  
   <!-- Google Tag Manager -->
   <script>
   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -88,9 +87,10 @@
   f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
   </script>
   <!-- End Google Tag Manager -->
+  
 
   
-    <meta name="description" content="Brando Schema is the documentation site for document-based entity types authored as a Markdown, YAML, and JSON triad.">
+    <meta name="description" content="An open vocabulary for governing brands in AI systems. BGV is the vocabulary behind Brando Schema.">
     <meta name="author" content="Jonathan Bowker">
     <meta name="keywords" content="">
 
@@ -118,7 +118,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -143,7 +143,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../../.." title="Brando – Brand-as-Code" class="md-header__button md-logo" aria-label="Brando – Brand-as-Code" data-md-component="logo">
+    <a href="../../.." title="BGV – Brand Governance Vocabulary" class="md-header__button md-logo" aria-label="BGV – Brand Governance Vocabulary" data-md-component="logo">
       
   <img src="../../../assets/images/4x/masthead_logo@4x.png" alt="logo">
 
@@ -156,7 +156,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Brando – Brand-as-Code
+            BGV – Brand Governance Vocabulary
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -175,7 +175,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
@@ -185,7 +185,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
@@ -278,12 +278,12 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../../.." title="Brando – Brand-as-Code" class="md-nav__button md-logo" aria-label="Brando – Brand-as-Code" data-md-component="logo">
+    <a href="../../.." title="BGV – Brand Governance Vocabulary" class="md-nav__button md-logo" aria-label="BGV – Brand Governance Vocabulary" data-md-component="logo">
       
   <img src="../../../assets/images/4x/masthead_logo@4x.png" alt="logo">
 
     </a>
-    Brando – Brand-as-Code
+    BGV – Brand Governance Vocabulary
   </label>
   
     <div class="md-nav__source">
@@ -334,6 +334,12 @@
   
   
     
+    
+      
+        
+      
+        
+      
     
     
     
@@ -411,70 +417,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../getting-started-markdown/" class="md-nav__link">
+      <a href="../../../build-your-own-dataset/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Quickstart (Markdown)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../getting-started-yaml/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Quickstart (YAML)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../getting-started-jsonld/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Quickstart (JSON)
+    Build your brand dataset
   
 
     
@@ -499,20 +449,42 @@
       
   
   
-    
   
   
-  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -522,7 +494,7 @@
   <span class="md-ellipsis">
     
   
-    Entity Types
+    Entities
   
 
     
@@ -533,12 +505,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Entity Types
+    Entities
   
 
           </label>
@@ -551,7 +523,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../" class="md-nav__link">
+      <a href="../../../entities/" class="md-nav__link">
         
   
   
@@ -578,7 +550,61 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../../entities/brand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
     
+  
+    Brand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -589,17 +615,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_3" >
         
           
-          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/strategy/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Strategy and planning
+    Strategy
   
 
     
@@ -607,19 +634,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Strategy and planning
+    Strategy
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -628,14 +663,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../strategy-and-planning/market-report/" class="md-nav__link">
+      <a href="../../../entities/mission/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Market report
+    Mission
   
 
     
@@ -656,7 +691,1421 @@
   
   
     <li class="md-nav__item">
-      <a href="../../strategy-and-planning/campaign-strategy/" class="md-nav__link">
+      <a href="../../../entities/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/core-value/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core value
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/brand-promise/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand promise
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/market-position/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market position
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/brand-narrative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand narrative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/competitor-context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Competitor context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/brand-architecture-role/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand architecture role
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/brand-strategy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand strategy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/market-report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/verbal-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verbal identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verbal identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/verbal-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verbal style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/tone-of-voice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tone of voice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/dialogue-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dialogue style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/writing-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/naming-convention/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Naming convention
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/key-message/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Key message
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/tagline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tagline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/approved-term/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approved term
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/prohibited-term/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prohibited term
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/prompt-scaffold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prompt scaffold
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/visual-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visual identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/visual-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/logo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/colour-palette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colour palette
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/typography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Typography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/imagery-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Imagery style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/motion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/colour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/typeface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Typeface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/audio-identity/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio identity
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Audio identity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/audio-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/audio-logo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio logo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/voice-signature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Voice signature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/pronunciation-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pronunciation guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/speech-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Speech style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/audio-cue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio cue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/pronunciation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pronunciation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/applications/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applications
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_7" id="__nav_3_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/campaign/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campaign
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/branded-category/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Branded category
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/toolkit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Toolkit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/campaign-strategy/" class="md-nav__link">
         
   
   
@@ -684,7 +2133,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../strategy-and-planning/persona-card/" class="md-nav__link">
+      <a href="../../../entities/persona-card/" class="md-nav__link">
         
   
   
@@ -692,34 +2141,6 @@
     
   
     Persona card
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../strategy-and-planning/benchmark-example/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Benchmark example
   
 
     
@@ -749,6 +2170,36 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -758,17 +2209,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_3" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_8" >
         
           
-          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/governance/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Marketing and messaging
+    Governance
   
 
     
@@ -776,19 +2228,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Marketing and messaging
+    Governance
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -797,7 +2257,147 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marketing-and-messaging/approved-example/" class="md-nav__link">
+      <a href="../../../entities/policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Policy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/automation-rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automation rule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/standard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Standard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/benchmark-example/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benchmark example
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/approved-example/" class="md-nav__link">
         
   
   
@@ -825,7 +2425,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marketing-and-messaging/discouraged-example/" class="md-nav__link">
+      <a href="../../../entities/discouraged-example/" class="md-nav__link">
         
   
   
@@ -853,7 +2453,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marketing-and-messaging/prohibited-example/" class="md-nav__link">
+      <a href="../../../entities/prohibited-example/" class="md-nav__link">
         
   
   
@@ -874,98 +2474,14 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
               
                 
   
   
-    
   
   
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Claims and disclosures
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Claims and disclosures
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Product claim
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../../../entities/product-claim/" class="md-nav__link">
         
   
   
@@ -981,48 +2497,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#entity-properties" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Entity properties
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Examples
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -1035,7 +2509,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../regulatory-disclosure/" class="md-nav__link">
+      <a href="../../../entities/regulatory-disclosure/" class="md-nav__link">
         
   
   
@@ -1063,7 +2537,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../sustainability-statement/" class="md-nav__link">
+      <a href="../../../entities/sustainability-statement/" class="md-nav__link">
         
   
   
@@ -1084,63 +2558,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
-        
-          
-          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Evidence and governance
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Evidence and governance
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
                 
   
@@ -1148,63 +2565,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../evidence-and-governance/evidence-record/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Evidence record
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../evidence-and-governance/audit-record/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Audit record
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../evidence-and-governance/source-document/" class="md-nav__link">
+      <a href="../../../entities/source-document/" class="md-nav__link">
         
   
   
@@ -1233,20 +2594,27 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
+              
+                
   
   
   
   
     
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1257,17 +2625,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_9" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/approvals/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Properties
+    Approvals
   
 
     
@@ -1275,22 +2644,259 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Properties
+    Approvals
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
               
+            
+              
                 
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/approval-decision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approval decision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/rule-exception/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rule exception
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/evidence-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evidence record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/audit-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../vocabulary/shared/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Shared
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../entities/brand-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand style
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
   
   
   
@@ -1303,7 +2909,7 @@
   <span class="md-ellipsis">
     
   
-    All properties
+    Properties
   
 
     
@@ -1315,207 +2921,30 @@
     </li>
   
 
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/jsonLdSidecar/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
     
-  
-    JSON sidecar link
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/brand-and-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Brand & context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/expression/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Expression tokens
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/governance/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Governance & policy
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/product-and-category/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Product & category
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/runtime-and-campaign/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Runtime & campaigns
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../properties/cross-type/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shared properties
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
       
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entity examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1527,6 +2956,16 @@
   
   
     
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1537,17 +2976,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    About
+    Reference
   
 
     
@@ -1558,12 +2997,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    About
+    Reference
   
 
           </label>
@@ -1576,14 +3015,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../about/" class="md-nav__link">
+      <a href="../../../vocabulary/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    About Brando Schema
+    How to read BGV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    W3C standards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../vocabulary/changes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Change history
   
 
     
@@ -1612,6 +3107,102 @@
     
   
     BGML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About BGV
   
 
     
@@ -1774,7 +3365,7 @@
   <a href="#entity-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Entity properties
+        Properties in this dataset
       
     </span>
   </a>
@@ -1813,175 +3404,623 @@
 
 
 <h1 id="product-claim">Product claim</h1>
-<p>A product claim captures a governed product statement that must be evidence-backed and scoped to a specific product context.</p>
-<h2 id="entity-properties">Entity properties</h2>
+<p>A product claim holds the exact wording that a brand can use about a product, with the evidence behind it.</p>
+<p>This is an example of the <a href="../../../entities/product-claim/">Product claim</a> entity. <a href="../../">Back to all entity examples</a></p>
+<h2 id="entity-properties">Properties in this dataset</h2>
+<p>On the product claim:</p>
+<div class="bgv-properties">
 <table>
 <thead>
 <tr>
 <th>Property</th>
-<th>Type</th>
-<th>Description</th>
+<th>Expected value</th>
+<th>Definition</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td>IRI</td>
-<td>Stable identifier for the claim.</td>
-</tr>
-<tr>
-<td><code>title</code></td>
+<td><a href="../../../properties/statement/"><code>shared.<wbr>statement</code></a></td>
 <td>Text</td>
-<td>Human-readable claim title.</td>
+<td>The main content of this entry, in words. Check the entry's type and status before using it.</td>
 </tr>
 <tr>
-<td><code>dataSource</code></td>
+<td><a href="../../../properties/hasPolicy/"><code>governance.<wbr>has_<wbr>policy</code></a></td>
+<td><a href="../../../entities/policy/">Policy</a></td>
+<td>Attaches governance, safety, and compliance policies to a brand, context or document.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/hasEvidenceRecord/"><code>approvals.<wbr>has_<wbr>evidence_<wbr>record</code></a></td>
+<td><a href="../../../entities/evidence-record/">Evidence record</a></td>
+<td>Links something to a record of the proof behind it.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/appliesToProduct/"><code>applications.<wbr>applies_<wbr>to_<wbr>product</code></a></td>
+<td><a href="https://schema.org/Product">Product</a></td>
+<td>Links something to a product that it applies to.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/region/"><code>applications.<wbr>region</code></a></td>
 <td>Text</td>
-<td>Evidence basis for the claim.</td>
+<td>A country or part of a country where this applies, as an ISO 3166 code such as GB.</td>
 </tr>
 <tr>
-<td><code>reviewWorkflow</code></td>
+<td><a href="../../../properties/status/"><code>shared.<wbr>status</code></a></td>
+<td>One of: draft, approved, withdrawn</td>
+<td>Whether this is in use: draft, approved or withdrawn.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/startDate/"><code>shared.<wbr>start_<wbr>date</code></a></td>
+<td>Date</td>
+<td>The first day this applies.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/endDate/"><code>shared.<wbr>end_<wbr>date</code></a></td>
+<td>Date</td>
+<td>The last day this applies.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/owner/"><code>shared.<wbr>owner</code></a></td>
 <td>Text</td>
-<td>Review path for the claim.</td>
+<td>The person or role who looks after this and keeps it up to date.</td>
 </tr>
 <tr>
-<td><code>appliesToProduct</code></td>
+<td><a href="../../../properties/approver/"><code>approvals.<wbr>approver</code></a></td>
 <td>Text</td>
-<td>Product the claim applies to.</td>
+<td>The person or role who must approve this. On a policy, a standard or a brand, they approve the rules in it and settle clashes.</td>
 </tr>
 <tr>
-<td><code>brando:jsonLdSidecar</code></td>
-<td>URL</td>
-<td>Linked JSON sidecar for the same entity.</td>
+<td><a href="../../../properties/belongsToBrand/"><code>shared.<wbr>belongs_<wbr>to_<wbr>brand</code></a></td>
+<td><a href="../../../entities/brand/">Brand</a></td>
+<td>The brand this belongs to.</td>
 </tr>
 </tbody>
 </table>
+</div>
+<p>Also on its rules:</p>
+<div class="bgv-properties">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Expected value</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../../properties/ruleType/"><code>governance.<wbr>rule_<wbr>type</code></a></td>
+<td>One of: must, must not, may</td>
+<td>Whether the rule says what people must do, must not do or may do.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/enforcementLevel/"><code>governance.<wbr>enforcement_<wbr>level</code></a></td>
+<td>Text</td>
+<td>How strictly to follow a rule: mandatory, advisory or conditional. Older files can use other values.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/reason/"><code>shared.<wbr>reason</code></a></td>
+<td>Text</td>
+<td>Why this is there: the thinking behind it.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/appliesTo/"><code>applications.<wbr>applies_<wbr>to</code></a></td>
+<td>Text</td>
+<td>Any other limit on where this applies, in words, such as certain products, personas or one campaign.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/governs/"><code>governance.<wbr>governs</code></a></td>
+<td>Any entity or piece of work</td>
+<td>Links a rule to what it is about, such as a logo, a tone of voice or a claim.</td>
+</tr>
+<tr>
+<td><a href="../../../properties/useApprover/"><code>approvals.<wbr>use_<wbr>approver</code></a></td>
+<td>Text</td>
+<td>The person or role who approves each piece of work done under a conditional rule.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>From JSON-LD and Schema.org, which define their own names:</p>
+<div class="bgv-properties">
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Expected value</th>
+<th>Use here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@id</code></td>
+<td>Web address</td>
+<td>The permanent address of this item.</td>
+</tr>
+<tr>
+<td><a href="https://schema.org/name"><code>schema:name</code></a></td>
+<td>Text</td>
+<td>The name people see.</td>
+</tr>
+<tr>
+<td><a href="https://schema.org/encoding"><code>schema:encoding</code></a></td>
+<td>Link</td>
+<td>The BGV JSON sidecar for the same document.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Each rule is a separate <code>governance.<wbr>rule</code>, and belongs to a policy. Its wording makes sense on its own, so that an AI tool that finds only the rule can still apply it.</p>
 <h2 id="examples">Examples</h2>
-<p>The three tabs below show the same <code>ABC Example Inc</code> entity as a Markdown body, YAML frontmatter, and JSON sidecar.</p>
+<p>This dataset is two files with matching names: <code>faster-workflow-handoff-visibility.md</code>, with YAML front matter at the top, and <code>faster-workflow-handoff-visibility.json</code>, its BGV JSON sidecar. The front matter holds the main facts, and the sidecar holds all of them.</p>
 <div class="entity-example">
   <div class="entity-example__heading">
     <span class="entity-example__icon"></span>
     <span class="entity-example__label">Example 1</span>
   </div>
-  <p class="entity-example__intro"><em>ABC Example Inc governed product claim.</em></p>
+  <p class="entity-example__intro"><em>ABC Example Inc's approved claim about clearer handoffs.</em></p>
 </div>
 
 <div class="entity-example-tabs">
   <input checked id="tab-markdown" name="entity-example-tabs" type="radio">
-  <input id="tab-yaml" name="entity-example-tabs" type="radio">
   <input id="tab-json" name="entity-example-tabs" type="radio">
   <div class="entity-example-tabs__labels">
-    <label for="tab-markdown">Markdown Body</label>
-    <label for="tab-yaml">YAML Frontmatter</label>
-    <label for="tab-json">JSON Sidecar</label>
+    <label for="tab-markdown">Markdown file</label>
+    <label for="tab-json">BGV JSON sidecar</label>
   </div>
   <div class="entity-example-tabs__panels">
     <div class="entity-example-tabs__panel entity-example-tabs__panel--markdown" markdown="1">
 
-<div class="highlight"><pre><span></span><code><span class="gh"># ABC Example Inc product claim: faster workflow handoff visibility</span>
+<div class="highlight"><pre><span></span><code>---
+'@context': https://brandoschema.com/context-v1.4.jsonld
+'@id': https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility
+'@type': governance.product_claim
+schema:name: 'Product claim: clearer workflow handoffs'
+shared.statement: Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff.
+governance.has_policy:
+  '@id': https://example.com/brands/abc-example-inc/policies/campaign-claims-policy
+shared.status: approved
+shared.start_date: '2026-01-12'
+shared.end_date: '2026-12-31'
+shared.owner: Head of Product Marketing
+approvals.approver: Legal counsel
+schema:encoding:
+<span class="gu">  '@id': https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility.json</span>
+<span class="gu">---</span>
 
-<span class="gu">## Summary</span>
+<span class="gh"># Product claim: clearer workflow handoffs</span>
 
-This claim states that ABC Flow Pilot helps operations teams improve visibility across workflow handoffs when configured with approved implementation support.
+<span class="gu">## The approved wording</span>
 
-<span class="gu">## Properties</span>
+<span class="k">&gt; </span><span class="ge">Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff.</span>
 
-<span class="k">-</span><span class="w"> </span><span class="gs">**Brand:**</span> ABC Example Inc
-<span class="k">-</span><span class="w"> </span><span class="gs">**Applies to product:**</span> ABC Flow Pilot
-<span class="k">-</span><span class="w"> </span><span class="gs">**Data source:**</span> Approved pilot evidence and implementation notes
-<span class="k">-</span><span class="w"> </span><span class="gs">**Review workflow:**</span> Product marketing review, legal review, brand review
+Use it in the UK, from 12 January to 31 December 2026, with the disclosure next to it.
 
-<span class="gu">## Relationships</span>
+<span class="gu">## A good example</span>
 
-<span class="k">-</span><span class="w"> </span><span class="gs">**Has policy:**</span> ABC Example Inc campaign claims policy
-<span class="k">-</span><span class="w"> </span><span class="gs">**Effective during:**</span> 2026 launch and retained proof period
-<span class="k">-</span><span class="w"> </span><span class="gs">**References evidence record:**</span> ABC Example Inc launch evidence record
+<span class="k">&gt; </span><span class="ge">Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff. Results depend on how ABC Flow Pilot is set up and used.</span>
 
-<span class="gu">## Controls</span>
+<span class="gu">## A claim we never make</span>
 
-<span class="k">-</span><span class="w"> </span><span class="gs">**Required:**</span> Keep the claim scoped to visibility and workflow handoffs
-<span class="k">-</span><span class="w"> </span><span class="gs">**Prohibited:**</span> Guaranteed time savings or universal outcome statements
-<span class="k">-</span><span class="w"> </span><span class="gs">**Reviewed:**</span> Before each campaign reuse
+<span class="k">&gt; </span><span class="ge">Guaranteed 40% productivity improvement in 30 days</span>
 
-<span class="gu">## References</span>
+It promises a fixed result. We have no evidence for the figure, and results differ between customers.
 
-<span class="k">-</span><span class="w"> </span>ABC Example Inc launch evidence record
-<span class="k">-</span><span class="w"> </span>ABC Example Inc source document set
-<span class="k">-</span><span class="w"> </span>ABC Example Inc regulatory disclosure on deployment conditions
-</code></pre></div>
+<span class="gu">## Rules</span>
 
-    </div>
-    <div class="entity-example-tabs__panel entity-example-tabs__panel--yaml" markdown="1">
+These eight rules are the campaign claims policy. All of them are in force in every country and channel, unless the rule says otherwise.
 
-<div class="highlight"><pre><span></span><code><span class="nt">brando_type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ProductClaim</span>
-<span class="nt">id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility</span>
-<span class="nt">title: ABC Example Inc product claim</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">faster workflow handoff visibility</span>
-<span class="nt">tags</span><span class="p">:</span>
-<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">product-claim</span>
-<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">evidence-backed</span>
-<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">workflow-automation</span>
-<span class="s">&quot;brando:jsonLdSidecar&quot;</span><span class="p p-Indicator">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility.json</span>
-<span class="nt">properties</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">brand</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc</span>
-<span class="w">  </span><span class="nt">appliesToProduct</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Flow Pilot</span>
-<span class="w">  </span><span class="nt">dataSource</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Approved pilot evidence and implementation notes</span>
-<span class="w">  </span><span class="nt">reviewWorkflow</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Product marketing review, legal review, brand review</span>
-<span class="nt">relationships</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">hasPolicy</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc campaign claims policy</span>
-<span class="w">  </span><span class="nt">effectiveDuring</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2026 launch and retained proof period</span>
-<span class="w">  </span><span class="nt">referencesEvidenceRecord</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc launch evidence record</span>
-<span class="nt">controls</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">required</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Keep the claim scoped to visibility and workflow handoffs</span>
-<span class="w">  </span><span class="nt">prohibited</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Guaranteed time savings or universal outcome statements</span>
-<span class="w">  </span><span class="nt">reviewed</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Before each campaign reuse</span>
-<span class="nt">references</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">evidenceRecords</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc launch evidence record</span>
-<span class="w">  </span><span class="nt">sourceDocuments</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc source document set</span>
-<span class="w">  </span><span class="nt">disclosures</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ABC Example Inc regulatory disclosure on deployment conditions</span>
+| Rule | Strictness |
+| --- | --- |
+| Don't promise or guarantee a result, such as a time saving or a productivity figure, unless an approved product claim says so. | Must not, mandatory |
+| Don't state a product benefit unless you use the exact wording of an approved product claim. Reworded, shortened and translated versions aren't approved, and nor are customers' own words. | Must not, mandatory |
+| Check every campaign against our prohibited examples before anyone approves it. | Must, mandatory |
+| Tell Legal counsel when an agency or partner uses a prohibited claim about our products. | Must, mandatory |
+| Don't use the handoff claim to say or suggest that customers save time or money. | Must not, mandatory |
+| Show the disclosure on set-up conditions next to the handoff claim, in the same view. | Must, mandatory |
+| You may reuse the handoff claim in a new campaign once the Head of Product Marketing has approved that campaign. | May, with approval each time |
+| Say next to the five-day set-up offer that it is for new customers in the UK. From 12 January to 31 March 2026. | Must, mandatory |
+
+<span class="gu">## Approved claims</span>
+
+| Claim | Where and when | Evidence |
+| --- | --- | --- |
+| Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff. | UK, 12 January to 31 December 2026 | Launch evidence record. It covers finding work at a handoff. It doesn't cover time or cost |
+| Live in five working days, or your first month is free. | UK, 12 January to 31 March 2026 | UK set-up times |
+
+The disclosure is: "Results depend on how ABC Flow Pilot is set up and used." The UK advertising code (CAP Code, rule 3.9) says that adverts must not mislead by leaving out significant limits on a claim.
+
+<span class="gu">## Who decides</span>
+
+Legal counsel approves the rules and the claims, and any exception or change to them. Legal counsel also decides if two of these rules clash. Daniel Osei, Legal counsel, approved all of them on 9 January 2026, from 12 January.
+
+The Head of Product Marketing looks after the policy, and approves each new campaign that reuses the handoff claim.
 </code></pre></div>
 
     </div>
     <div class="entity-example-tabs__panel entity-example-tabs__panel--json" markdown="1">
 
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;@context&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;schema&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://schema.org/&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;brando&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://brandoschema.com/&quot;</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;@id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;@type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;brando:ProductClaim&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;schema:name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ABC Example Inc product claim: faster workflow handoff visibility&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;brando:jsonLdSidecar&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility.json&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;brando:properties&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;brand&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ABC Example Inc&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;appliesToProduct&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ABC Flow Pilot&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;dataSource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Approved pilot evidence and implementation notes&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;reviewWorkflow&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Product marketing review, legal review, brand review&quot;</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;brando:relationships&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;hasPolicy&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;ABC Example Inc campaign claims policy&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;effectiveDuring&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;2026 launch and retained proof period&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;referencesEvidenceRecord&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;ABC Example Inc launch evidence record&quot;</span><span class="p">]</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;brando:controls&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;required&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Keep the claim scoped to visibility and workflow handoffs&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;prohibited&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Guaranteed time savings or universal outcome statements&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;reviewed&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Before each campaign reuse&quot;</span><span class="p">]</span>
-<span class="w">  </span><span class="p">},</span>
-<span class="w">  </span><span class="nt">&quot;brando:references&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;evidenceRecords&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;ABC Example Inc launch evidence record&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;sourceDocuments&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;ABC Example Inc source document set&quot;</span><span class="p">],</span>
-<span class="w">    </span><span class="nt">&quot;disclosures&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;ABC Example Inc regulatory disclosure on deployment conditions&quot;</span><span class="p">]</span>
-<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="nt">"@context"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://brandoschema.com/context-v1.4.jsonld"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"@graph"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.product_claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Product claim: clearer workflow handoffs"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.has_policy"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/policies/campaign-claims-policy"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"approvals.has_evidence_record"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/evidence/launch-record-q1-2026"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.applies_to_product"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/products/abc-flow-pilot"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"schema:Product"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ABC Flow Pilot"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.region"</span><span class="p">:</span><span class="w"> </span><span class="s2">"GB"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.owner"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Product Marketing"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"brand"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ABC Example Inc"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"shared.owner"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Brand"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Brand"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"schema:encoding"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility.json"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"schema:MediaObject"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"schema:encodingFormat"</span><span class="p">:</span><span class="w"> </span><span class="s2">"application/ld+json"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/policies/campaign-claims-policy"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.policy"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ABC Example Inc campaign claims policy"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"What we can and can't say about our products in marketing."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.owner"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Product Marketing"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.has_rule"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/no-guaranteed-results"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/approved-claim-wording"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/check-prohibited-claims"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/report-partner-claims"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-no-savings"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-disclosure"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-reuse"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/set-up-offer-terms"</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"governance.refusal_strategies"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Say why we can't make the claim, and offer wording from an approved product claim."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/no-guaranteed-results"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"No guaranteed results"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Don't promise or guarantee a result, such as a time saving or a productivity figure, unless an approved product claim says so."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must not"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Results depend on how each customer sets up and uses the product."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/approved-claim-wording"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Wording of product benefits"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Don't state a product benefit unless you use the exact wording of an approved product claim. Reworded, shortened and translated versions aren't approved, and nor are customers' own words."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must not"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Our evidence supports that wording, and nothing more."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/check-prohibited-claims"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Check campaigns for prohibited claims"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Check every campaign against our prohibited examples before anyone approves it."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"applications.applies_to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"campaigns"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"It's easier to fix a claim before it's published."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/report-partner-claims"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Report prohibited claims by partners"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tell Legal counsel when an agency or partner uses a prohibited claim about our products."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"applications.applies_to"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="s2">"agency work"</span><span class="p">,</span>
+<span class="w">        </span><span class="s2">"partner work"</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We are responsible for claims that others make for us."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-no-savings"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"No time or cost saving from the handoff claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Don't use the handoff claim to say or suggest that customers save time or money."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must not"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.governs"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Our evidence doesn't cover time or cost."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-disclosure"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Disclosure beside the handoff claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Show the disclosure on set-up conditions next to the handoff claim, in the same view."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.governs"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/disclosures/set-up-conditions"</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"People need the condition when they read the claim."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-reuse"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Reusing the handoff claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"You may reuse the handoff claim in a new campaign once the Head of Product Marketing has approved that campaign."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"may"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"conditional"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.governs"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.applies_to"</span><span class="p">:</span><span class="w"> </span><span class="s2">"new campaigns"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Somebody needs to check that the claim still fits."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.use_approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Product Marketing"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/set-up-offer-terms"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.rule"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Terms beside the set-up offer"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Say next to the five-day set-up offer that it is for new customers in the UK."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.rule_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"must"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.enforcement_level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mandatory"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.governs"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/five-day-set-up"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.region"</span><span class="p">:</span><span class="w"> </span><span class="s2">"GB"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-03-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"People need to know whether the offer covers them."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/five-day-set-up"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.product_claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Product claim: five-day set-up offer"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Live in five working days, or your first month is free."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.has_policy"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/policies/campaign-claims-policy"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"approvals.has_evidence_record"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/evidence/set-up-times-q1-2026"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.applies_to_product"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/products/abc-flow-pilot"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.region"</span><span class="p">:</span><span class="w"> </span><span class="s2">"GB"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-03-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.owner"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Product Marketing"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/disclosures/set-up-conditions"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.regulatory_disclosure"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Disclosure on set-up conditions"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Results depend on how ABC Flow Pilot is set up and used."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The UK advertising code (CAP Code, rule 3.9) says that adverts must not mislead by leaving out significant limits on a claim."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"applications.region"</span><span class="p">:</span><span class="w"> </span><span class="s2">"GB"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.owner"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Head of Product Marketing"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/evidence/launch-record-q1-2026"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approvals.evidence_record"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Launch evidence record"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Findings from the ABC Flow Pilot trial, with notes on how each team was set up. It covers finding work at a handoff. It doesn't cover time or cost."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-08"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/evidence/set-up-times-q1-2026"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approvals.evidence_record"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"UK set-up times"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"How long each UK set-up took in the ABC Flow Pilot trial, from September to December 2025, with the staff we have for the launch. Every one was finished within five working days."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-08"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-03-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/decisions/claims-january-2026"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approvals.decision"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Decision on the claims, the disclosure and the claims rules"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decision_work"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/faster-workflow-handoff-visibility"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/claims/five-day-set-up"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/disclosures/set-up-conditions"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/no-guaranteed-results"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/approved-claim-wording"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/check-prohibited-claims"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/report-partner-claims"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-no-savings"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-disclosure"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/handoff-claim-reuse"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/set-up-offer-terms"</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"approvals.decision_status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decided_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Daniel Osei, Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decision_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-09"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/decisions/approved-launch-example"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approvals.decision"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Decision on the approved launch example"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decision_work"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/examples/approved/workflow-confidence-launch"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"approvals.decision_status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"approved"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.approver"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decided_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Daniel Osei, Legal counsel"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"approvals.decision_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-09"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/examples/prohibited/guaranteed-productivity-improvement"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.prohibited_example"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Prohibited claim: guaranteed productivity improvement"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Guaranteed 40% productivity improvement in 30 days"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This claim promises a fixed result. We have no evidence for the figure, and results differ between customers."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.breaks_rule"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/rules/no-guaranteed-results"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"governance.has_approved_example"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/examples/approved/workflow-confidence-launch"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"governance.risk_tag"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unsupported-performance-claim"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"governance.has_policy"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/policies/campaign-claims-policy"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"applications.applies_to_product"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/products/abc-flow-pilot"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc/examples/approved/workflow-confidence-launch"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"governance.approved_example"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ABC Example Inc approved launch messaging example"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"schema:description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"It uses the exact wording of the approved claim, with the disclosure next to it."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.statement"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Set up with our support, ABC Flow Pilot helps operations teams see where work is at every handoff. Results depend on how ABC Flow Pilot is set up and used."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.start_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-01-12"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.end_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-31"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"shared.belongs_to_brand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"@id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/brands/abc-example-inc"</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
 <span class="p">}</span>
 </code></pre></div>
 
@@ -2021,7 +4060,7 @@ This claim states that ABC Flow Pilot helps operations teams improve visibility 
   &bull;
   <a href="../../..">Brandoschema.com</a>
   &bull;
-  V1.3 | 22-04-2026
+  V1.4 | 19-12-2026
 </div>
       
     </div>
@@ -2037,14 +4076,12 @@ This claim states that ABC Flow Pilot helps operations teams improve visibility 
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.copy", "content.code.wrap", "content.headings.anchor", "header.autohide", "navigation.expand"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.copy", "content.code.wrap", "content.headings.anchor", "header.autohide", "navigation.expand", "navigation.indexes"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
         <script src="../../../js/nav-depth.js"></script>
-      
-        <script src="../../../js/smooth-scroll.js"></script>
       
         <script src="https://d3js.org/d3.v7.min.js"></script>
       

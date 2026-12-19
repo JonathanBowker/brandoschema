@@ -2,542 +2,1570 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://brandoschema.com/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/about/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/bgml/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/build-your-own-dataset/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/faq/</loc>
-         <lastmod>2026-04-23</lastmod>
-    </url>
-    <url>
-         <loc>https://brandoschema.com/getting-started-jsonld/</loc>
-         <lastmod>2026-04-23</lastmod>
-    </url>
-    <url>
-         <loc>https://brandoschema.com/getting-started-markdown/</loc>
-         <lastmod>2026-04-23</lastmod>
-    </url>
-    <url>
-         <loc>https://brandoschema.com/getting-started-yaml/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/getting-started/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/how-to-use/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/how-we-tested-it/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/partner/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/standards/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/terms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/approval-decision/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/approved-example/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/approved-term/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/audio-cue/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/audio-logo/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/audio-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/audio-token/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/audit-record/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/automation-rule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/benchmark-example/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-architecture-role/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-expression-token/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-narrative/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-promise/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-strategy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/brand/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/branded-category/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/campaign-strategy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/campaign/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/colour-palette/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/colour/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/competitor-context/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/context/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/core-value/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/dialogue-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/discouraged-example/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/evidence-record/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/imagery-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/key-message/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/logo/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/market-position/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/market-report/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/mission/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/motion/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/naming-convention/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/persona-card/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/policy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/product-claim/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/prohibited-example/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/prohibited-term/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/prompt-scaffold/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/pronunciation-guide/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/pronunciation/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/regulatory-disclosure/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/rule-exception/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/rule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/source-document/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/speech-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/standard/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/sustainability-statement/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/tagline/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/tone-of-voice/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/toolkit/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/typeface/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/typography/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/verbal-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/verbal-token/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/vision/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/visual-style/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/visual-token/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/voice-signature/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entities/writing-style/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/claims-and-disclosures/product-claim/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/claims-and-disclosures/regulatory-disclosure/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/claims-and-disclosures/sustainability-statement/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/evidence-and-governance/audit-record/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/evidence-and-governance/evidence-record/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/evidence-and-governance/source-document/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/marketing-and-messaging/approved-example/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/marketing-and-messaging/discouraged-example/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/marketing-and-messaging/prohibited-example/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/strategy-and-planning/benchmark-example/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/strategy-and-planning/campaign-strategy/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/strategy-and-planning/market-report/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/entity-types/strategy-and-planning/mission/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/entity-types/strategy-and-planning/persona-card/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/appliesTo/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/appliesToGTIN/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/appliesToProduct/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/approval-decision/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/approvalCondition/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/approvalExpires/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/approvalStatus/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/approvedTerms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/approver/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/assetPreview/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/assetURL/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audiencePersona/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audienceSegment/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audio-identity/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audioCue/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audioLogo/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/audioLogoNotes/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/audioLogoPlacement/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/audioLogoVersion/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/audioLogoVisual/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audioReferenceLink/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/audioUsageGuidelines/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/automation-rule/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/automationAction/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/basedOn/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/belongsToBrand/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brand-and-context/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brand-expression/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brand/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brandArchitectureRole/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brandName/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brandNarrative/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/brandPromise/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/brandStrategy/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/branded-category/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/breaksRule/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/campaign/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/campaignName/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/campaignTheme/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/capitalLetterRule/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/categoryApprovedTerms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/categoryClass/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/categoryDepartment/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/categoryItemType/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/categoryProhibitedTerms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/changesRule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/channel/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/checkedWork/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/closing/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourCmyk/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourHex/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourPairing/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/colourPalette/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourProportion/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourRgb/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourRole/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourSpot/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/colourUse/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/competitor/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/competitorContext/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/competitorDifference/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/competitorGap/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/competitorStrength/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/complianceTags/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/context/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/contrastLevel/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/coreValues/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/cross-type/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/cueAlternative/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/cueEvent/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/cueVolume/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/dataSource/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/decidedBy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/decisionAgainst/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/decisionDate/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/dialogueStyle/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/domainContext/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/downloadableFile/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/drawsOn/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/effectiveDuring/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/embeddingQuality/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/endDate/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/endorsementWording/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/enforcementLevel/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/exceptionToRule/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/expression/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/externalSystem/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/externalSystemId/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/googleProductCategoryId/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/governance/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/governanceModel/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/governs/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/gpcCategoryCode/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/gpcCategoryDescription/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/greeting/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/guardRails/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/handoverWording/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasApprovedExample/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasAutomationRule/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasCampaign/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasColour/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasContext/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasEvidenceRecord/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasPolicy/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasProductCategory/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasProductItem/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasProductPersona/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasPronunciation/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasRule/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/hasSyntheticPersona/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/hasTypeface/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageColourTreatment/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageComposition/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageConsent/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageLighting/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imagePeople/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageSubject/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageToAvoid/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/imageType/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/imageryStyles/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/inheritsPolicies/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/inheritsStyles/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/inheritsTokens/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/jsonLdSidecar/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/keyMessages/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/lastChecked/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/lineSpacing/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/listOrder/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/logo/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoAltText/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoBackground/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoClearSpace/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoColourVersion/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoMinimumSize/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoMisuse/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoPlacement/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/logoVersion/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/marketPosition/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/messageSupport/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/messageVariant/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/mission/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/missionActivity/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/missionOutcome/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/missionStatement/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/monitoredMetric/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionDuration/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionEasing/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionLogo/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionPurpose/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionReduced/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/motionRules/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/motionTransition/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/mustDos/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/mustNotDos/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/nameExample/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/nameLockupRule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/nameToAvoid/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/namingConvention/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/namingPattern/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/namingSubject/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/narrativeLength/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/narrativeOrigin/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/narrativeTheme/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/narrativeTurningPoint/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/numberFormat/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/owner/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/parentBrand/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/personaCard/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/policy/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/positionDifference/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/positionNeed/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/positionPriceLevel/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/priority/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/product-and-category/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/productCategoryName/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/productItem/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/prohibitedTerms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promiseCondition/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promiseRemedy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promptInput/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promptModel/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promptOutputFormat/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/promptScaffold/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/promptTask/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/pronounUse/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/pronouncedTerm/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/pronunciationAlphabet/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/pronunciationGuide/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/pronunciationMistake/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/pronunciationSounds/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/punctuationRule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/questionStyle/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/readingLevel/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reason/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/refusalStrategies/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/region/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/replyLength/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reportCategoryTerm/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reportFinding/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reportMarket/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reportMethod/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/reportPeriod/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/retrievableInLLM/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/reviewWorkflow/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/riskScenarios/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/riskTag/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/roleType/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/rule-exception/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/rule/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/ruleType/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/runtime-and-campaign/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/sampleRecording/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/sentenceLength/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/shortName/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/soundLength/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/speechEmotion/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/speechEmphasis/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/speechNumberStyle/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/speechPause/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/speechRate/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/speechStyle/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/spellingStandard/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/standard/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/startDate/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/statement/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/status/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/strategyChoice/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/strategyGoal/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/strategyReviewDate/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/styleGuide/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/subBrand/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/successMeasure/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/supportingFile/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/tagline/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/taglineLockup/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/taglineMark/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/taglineTranslation/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/taglineVariant/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/temporaryOverrides/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termAlternative/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termExample/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termException/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termForm/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termMatch/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termMeaning/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termPartOfSpeech/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/termReplaces/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/textAlignment/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/toneLimit/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/toneOfVoice/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/toneShift/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/toneTrait/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/toneTraitMeaning/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/toolkit/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/triggerType/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typeScale/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typefaceFallback/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typefaceLicence/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typefaceRole/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typefaceScript/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/typefaceWeight/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/typography/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/unspscCode/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/updatePolicy/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/useApprover/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/usesAudioStyle/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/usesAudioToken/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/usesVerbalStyle/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/usesVerbalToken/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/usesVisualStyle/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/usesVisualToken/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/valueBehaviour/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/valueMeaning/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/valueOpposite/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/verbal-identity/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visibilityRating/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/vision/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/visionMilestone/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visionStatement/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/visionTargetDate/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visual-identity/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visualReferenceLink/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visualToken/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/visualUsageGuidelines/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/voiceAccent/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/voiceAiNotice/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/voiceConsent/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/voicePitch/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/voiceSignature/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/properties/voiceWarmth/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://brandoschema.com/properties/writingStyle/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/applications/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/approvals/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/audio-identity/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/changes/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/governance/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/shared/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/strategy/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/verbal-identity/</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://brandoschema.com/vocabulary/visual-identity/</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
 </urlset>

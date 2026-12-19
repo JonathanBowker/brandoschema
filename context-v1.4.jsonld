@@ -1,0 +1,482 @@
+{
+  "@context": {
+    "bgv": "https://brandoschema.com/",
+    "brando": "https://brandoschema.com/",
+    "schema": "https://schema.org/",
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "brand": "bgv:Brand",
+    "strategy.has_mission": "bgv:mission",
+    "strategy.has_vision": "bgv:vision",
+    "strategy.has_core_value": "bgv:coreValues",
+    "strategy.has_promise": "bgv:brandPromise",
+    "strategy.has_market_position": "bgv:marketPosition",
+    "strategy.has_narrative": "bgv:brandNarrative",
+    "strategy.has_competitor_context": "bgv:competitorContext",
+    "strategy.has_architecture_role": "bgv:brandArchitectureRole",
+    "brand.name": "bgv:brandName",
+    "brand.inherits_styles": "bgv:inheritsStyles",
+    "strategy.has_plan": "bgv:brandStrategy",
+    "shared.belongs_to_brand": {
+      "@id": "bgv:belongsToBrand",
+      "@type": "@id"
+    },
+    "strategy.mission": "bgv:Mission",
+    "strategy.vision": "bgv:Vision",
+    "strategy.core_value": "bgv:CoreValue",
+    "strategy.promise": "bgv:BrandPromise",
+    "strategy.market_position": "bgv:MarketPosition",
+    "strategy.narrative": "bgv:BrandNarrative",
+    "strategy.competitor_context": "bgv:CompetitorContext",
+    "strategy.architecture_role": "bgv:BrandArchitectureRole",
+    "strategy.plan": "bgv:BrandStrategy",
+    "strategy.market_report": "bgv:MarketReport",
+    "strategy.success_measure": "bgv:successMeasure",
+    "shared.list_order": {
+      "@id": "bgv:listOrder",
+      "@type": "xsd:integer"
+    },
+    "shared.last_checked": {
+      "@id": "bgv:lastChecked",
+      "@type": "xsd:date"
+    },
+    "strategy.mission_activity": "bgv:missionActivity",
+    "strategy.mission_outcome": "bgv:missionOutcome",
+    "strategy.vision_target_date": {
+      "@id": "bgv:visionTargetDate",
+      "@type": "xsd:date"
+    },
+    "strategy.vision_milestone": "bgv:visionMilestone",
+    "strategy.value_meaning": "bgv:valueMeaning",
+    "strategy.value_behaviour": "bgv:valueBehaviour",
+    "strategy.value_opposite": "bgv:valueOpposite",
+    "strategy.promise_condition": "bgv:promiseCondition",
+    "strategy.promise_remedy": "bgv:promiseRemedy",
+    "strategy.position_need": "bgv:positionNeed",
+    "strategy.position_difference": "bgv:positionDifference",
+    "strategy.position_price_level": "bgv:positionPriceLevel",
+    "strategy.narrative_length": "bgv:narrativeLength",
+    "strategy.narrative_origin": "bgv:narrativeOrigin",
+    "strategy.narrative_turning_point": "bgv:narrativeTurningPoint",
+    "strategy.narrative_theme": "bgv:narrativeTheme",
+    "strategy.competitor": {
+      "@id": "bgv:competitor",
+      "@type": "@id"
+    },
+    "strategy.competitor_strength": "bgv:competitorStrength",
+    "strategy.competitor_gap": "bgv:competitorGap",
+    "strategy.competitor_difference": "bgv:competitorDifference",
+    "strategy.role_type": "bgv:roleType",
+    "strategy.parent_brand": {
+      "@id": "bgv:parentBrand",
+      "@type": "@id"
+    },
+    "strategy.sub_brand": {
+      "@id": "bgv:subBrand",
+      "@type": "@id"
+    },
+    "strategy.endorsement_wording": "bgv:endorsementWording",
+    "strategy.name_lockup_rule": "bgv:nameLockupRule",
+    "strategy.strategy_goal": "bgv:strategyGoal",
+    "strategy.strategy_choice": "bgv:strategyChoice",
+    "strategy.strategy_review_date": {
+      "@id": "bgv:strategyReviewDate",
+      "@type": "xsd:date"
+    },
+    "strategy.report_period": "bgv:reportPeriod",
+    "strategy.report_market": "bgv:reportMarket",
+    "strategy.report_finding": "bgv:reportFinding",
+    "strategy.report_method": "bgv:reportMethod",
+    "strategy.report_category_term": "bgv:reportCategoryTerm",
+    "verbal_identity.style": "bgv:VerbalStyle",
+    "verbal_identity.uses_style": {
+      "@id": "bgv:usesVerbalStyle",
+      "@type": "@id"
+    },
+    "verbal_identity.has_tone_of_voice": "bgv:toneOfVoice",
+    "verbal_identity.has_dialogue_style": "bgv:dialogueStyle",
+    "verbal_identity.has_writing_style": "bgv:writingStyle",
+    "verbal_identity.has_naming_convention": "bgv:namingConvention",
+    "verbal_identity.has_approved_term": "bgv:approvedTerms",
+    "verbal_identity.has_prohibited_term": "bgv:prohibitedTerms",
+    "verbal_identity.has_key_message": "bgv:keyMessages",
+    "verbal_identity.has_tagline": "bgv:tagline",
+    "verbal_identity.has_prompt_scaffold": "bgv:promptScaffold",
+    "verbal_identity.category_approved_terms": "bgv:categoryApprovedTerms",
+    "verbal_identity.category_prohibited_terms": "bgv:categoryProhibitedTerms",
+    "verbal_identity.tone_of_voice": "bgv:ToneOfVoice",
+    "verbal_identity.dialogue_style": "bgv:DialogueStyle",
+    "verbal_identity.writing_style": "bgv:WritingStyle",
+    "verbal_identity.naming_convention": "bgv:NamingConvention",
+    "verbal_identity.key_message": "bgv:KeyMessage",
+    "verbal_identity.tagline": "bgv:Tagline",
+    "verbal_identity.approved_term": "bgv:ApprovedTerm",
+    "verbal_identity.prohibited_term": "bgv:ProhibitedTerm",
+    "verbal_identity.prompt_scaffold": "bgv:PromptScaffold",
+    "verbal_identity.tone_trait": "bgv:toneTrait",
+    "verbal_identity.tone_trait_meaning": "bgv:toneTraitMeaning",
+    "verbal_identity.tone_limit": "bgv:toneLimit",
+    "verbal_identity.tone_shift": "bgv:toneShift",
+    "verbal_identity.greeting": "bgv:greeting",
+    "verbal_identity.closing": "bgv:closing",
+    "verbal_identity.pronoun_use": "bgv:pronounUse",
+    "verbal_identity.question_style": "bgv:questionStyle",
+    "verbal_identity.reply_length": "bgv:replyLength",
+    "verbal_identity.handover_wording": "bgv:handoverWording",
+    "verbal_identity.spelling_standard": "bgv:spellingStandard",
+    "verbal_identity.sentence_length": {
+      "@id": "bgv:sentenceLength",
+      "@type": "xsd:integer"
+    },
+    "verbal_identity.reading_level": "bgv:readingLevel",
+    "verbal_identity.punctuation_rule": "bgv:punctuationRule",
+    "verbal_identity.capital_letter_rule": "bgv:capitalLetterRule",
+    "verbal_identity.number_format": "bgv:numberFormat",
+    "verbal_identity.style_guide": {
+      "@id": "bgv:styleGuide",
+      "@type": "@id"
+    },
+    "verbal_identity.naming_subject": "bgv:namingSubject",
+    "verbal_identity.naming_pattern": "bgv:namingPattern",
+    "verbal_identity.name_example": "bgv:nameExample",
+    "verbal_identity.name_to_avoid": "bgv:nameToAvoid",
+    "verbal_identity.short_name": "bgv:shortName",
+    "verbal_identity.message_support": "bgv:messageSupport",
+    "verbal_identity.message_variant": "bgv:messageVariant",
+    "verbal_identity.tagline_variant": "bgv:taglineVariant",
+    "verbal_identity.tagline_translation": "bgv:taglineTranslation",
+    "verbal_identity.tagline_lockup": {
+      "@id": "bgv:taglineLockup",
+      "@type": "@id"
+    },
+    "verbal_identity.tagline_mark": "bgv:taglineMark",
+    "verbal_identity.term_meaning": "bgv:termMeaning",
+    "verbal_identity.term_replaces": {
+      "@id": "bgv:termReplaces",
+      "@type": "@id"
+    },
+    "verbal_identity.term_form": "bgv:termForm",
+    "verbal_identity.term_part_of_speech": "bgv:termPartOfSpeech",
+    "verbal_identity.term_example": "bgv:termExample",
+    "verbal_identity.term_alternative": {
+      "@id": "bgv:termAlternative",
+      "@type": "@id"
+    },
+    "verbal_identity.term_exception": "bgv:termException",
+    "verbal_identity.term_match": "bgv:termMatch",
+    "verbal_identity.prompt_task": "bgv:promptTask",
+    "verbal_identity.prompt_input": "bgv:promptInput",
+    "verbal_identity.prompt_output_format": "bgv:promptOutputFormat",
+    "verbal_identity.prompt_model": "bgv:promptModel",
+    "visual_identity.style": "bgv:VisualStyle",
+    "visual_identity.uses_style": {
+      "@id": "bgv:usesVisualStyle",
+      "@type": "@id"
+    },
+    "visual_identity.has_logo": "bgv:logo",
+    "visual_identity.has_colour_palette": "bgv:colourPalette",
+    "visual_identity.has_typography": "bgv:typography",
+    "visual_identity.visual_token": "bgv:visualToken",
+    "visual_identity.has_imagery_style": "bgv:imageryStyles",
+    "visual_identity.has_motion": "bgv:motionRules",
+    "visual_identity.reference_link": {
+      "@id": "bgv:visualReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "visual_identity.logo": "bgv:Logo",
+    "visual_identity.colour_palette": "bgv:ColourPalette",
+    "visual_identity.typography": "bgv:Typography",
+    "visual_identity.imagery_style": "bgv:ImageryStyle",
+    "visual_identity.motion": "bgv:Motion",
+    "visual_identity.colour": "bgv:Colour",
+    "visual_identity.typeface": "bgv:Typeface",
+    "visual_identity.logo_version": "bgv:logoVersion",
+    "visual_identity.logo_clear_space": "bgv:logoClearSpace",
+    "visual_identity.logo_minimum_size": "bgv:logoMinimumSize",
+    "visual_identity.logo_background": "bgv:logoBackground",
+    "visual_identity.logo_colour_version": "bgv:logoColourVersion",
+    "visual_identity.logo_placement": "bgv:logoPlacement",
+    "visual_identity.logo_misuse": "bgv:logoMisuse",
+    "visual_identity.logo_alt_text": "bgv:logoAltText",
+    "visual_identity.has_colour": "bgv:hasColour",
+    "visual_identity.colour_proportion": "bgv:colourProportion",
+    "visual_identity.colour_pairing": "bgv:colourPairing",
+    "visual_identity.contrast_level": "bgv:contrastLevel",
+    "visual_identity.colour_role": "bgv:colourRole",
+    "visual_identity.colour_hex": "bgv:colourHex",
+    "visual_identity.colour_rgb": "bgv:colourRgb",
+    "visual_identity.colour_cmyk": "bgv:colourCmyk",
+    "visual_identity.colour_spot": "bgv:colourSpot",
+    "visual_identity.colour_use": "bgv:colourUse",
+    "visual_identity.has_typeface": "bgv:hasTypeface",
+    "visual_identity.type_scale": "bgv:typeScale",
+    "visual_identity.line_spacing": "bgv:lineSpacing",
+    "visual_identity.text_alignment": "bgv:textAlignment",
+    "visual_identity.typeface_role": "bgv:typefaceRole",
+    "visual_identity.typeface_weight": "bgv:typefaceWeight",
+    "visual_identity.typeface_fallback": "bgv:typefaceFallback",
+    "visual_identity.typeface_script": "bgv:typefaceScript",
+    "visual_identity.typeface_licence": "bgv:typefaceLicence",
+    "visual_identity.image_type": "bgv:imageType",
+    "visual_identity.image_subject": "bgv:imageSubject",
+    "visual_identity.image_composition": "bgv:imageComposition",
+    "visual_identity.image_lighting": "bgv:imageLighting",
+    "visual_identity.image_colour_treatment": "bgv:imageColourTreatment",
+    "visual_identity.image_people": "bgv:imagePeople",
+    "visual_identity.image_to_avoid": "bgv:imageToAvoid",
+    "visual_identity.image_consent": "bgv:imageConsent",
+    "visual_identity.motion_purpose": "bgv:motionPurpose",
+    "visual_identity.motion_duration": "bgv:motionDuration",
+    "visual_identity.motion_easing": "bgv:motionEasing",
+    "visual_identity.motion_transition": "bgv:motionTransition",
+    "visual_identity.motion_logo": {
+      "@id": "bgv:motionLogo",
+      "@type": "@id"
+    },
+    "visual_identity.motion_reduced": "bgv:motionReduced",
+    "audio_identity.style": "bgv:AudioStyle",
+    "audio_identity.uses_style": {
+      "@id": "bgv:usesAudioStyle",
+      "@type": "@id"
+    },
+    "audio_identity.has_logo": "bgv:audioLogo",
+    "audio_identity.has_voice_signature": "bgv:voiceSignature",
+    "audio_identity.has_pronunciation_guide": "bgv:pronunciationGuide",
+    "audio_identity.has_speech_style": "bgv:speechStyle",
+    "audio_identity.has_cue": "bgv:audioCue",
+    "audio_identity.reference_link": {
+      "@id": "bgv:audioReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "audio_identity.logo": "bgv:AudioLogo",
+    "audio_identity.voice_signature": "bgv:VoiceSignature",
+    "audio_identity.pronunciation_guide": "bgv:PronunciationGuide",
+    "audio_identity.speech_style": "bgv:SpeechStyle",
+    "audio_identity.cue": "bgv:AudioCue",
+    "audio_identity.sound_length": "bgv:soundLength",
+    "audio_identity.sample_recording": {
+      "@id": "bgv:sampleRecording",
+      "@type": "@id"
+    },
+    "audio_identity.pronunciation": "bgv:Pronunciation",
+    "audio_identity.audio_logo_version": "bgv:audioLogoVersion",
+    "audio_identity.audio_logo_notes": "bgv:audioLogoNotes",
+    "audio_identity.audio_logo_placement": "bgv:audioLogoPlacement",
+    "audio_identity.audio_logo_visual": {
+      "@id": "bgv:audioLogoVisual",
+      "@type": "@id"
+    },
+    "audio_identity.voice_accent": "bgv:voiceAccent",
+    "audio_identity.voice_pitch": "bgv:voicePitch",
+    "audio_identity.voice_warmth": "bgv:voiceWarmth",
+    "audio_identity.voice_consent": "bgv:voiceConsent",
+    "audio_identity.voice_ai_notice": "bgv:voiceAiNotice",
+    "audio_identity.has_pronunciation": "bgv:hasPronunciation",
+    "audio_identity.pronunciation_alphabet": "bgv:pronunciationAlphabet",
+    "audio_identity.pronounced_term": "bgv:pronouncedTerm",
+    "audio_identity.pronunciation_sounds": "bgv:pronunciationSounds",
+    "audio_identity.pronunciation_mistake": "bgv:pronunciationMistake",
+    "audio_identity.speech_rate": {
+      "@id": "bgv:speechRate",
+      "@type": "xsd:integer"
+    },
+    "audio_identity.speech_pause": "bgv:speechPause",
+    "audio_identity.speech_emphasis": "bgv:speechEmphasis",
+    "audio_identity.speech_emotion": "bgv:speechEmotion",
+    "audio_identity.speech_number_style": "bgv:speechNumberStyle",
+    "audio_identity.cue_event": "bgv:cueEvent",
+    "audio_identity.cue_volume": "bgv:cueVolume",
+    "audio_identity.cue_alternative": "bgv:cueAlternative",
+    "applications.context": "bgv:Context",
+    "applications.has_context": {
+      "@id": "bgv:hasContext",
+      "@type": "@id"
+    },
+    "applications.audience_segment": "bgv:audienceSegment",
+    "applications.audience_persona": "bgv:audiencePersona",
+    "applications.applies_to": "bgv:appliesTo",
+    "applications.applies_to_product": {
+      "@id": "bgv:appliesToProduct",
+      "@type": "@id"
+    },
+    "applications.applies_to_gtin": "bgv:appliesToGTIN",
+    "applications.campaign": "bgv:Campaign",
+    "applications.has_campaign": {
+      "@id": "bgv:hasCampaign",
+      "@type": "@id"
+    },
+    "applications.campaign_name": "bgv:campaignName",
+    "applications.campaign_theme": "bgv:campaignTheme",
+    "applications.category": "bgv:BrandedCategory",
+    "applications.has_category": {
+      "@id": "bgv:hasProductCategory",
+      "@type": "@id"
+    },
+    "applications.category_name": "bgv:productCategoryName",
+    "applications.category_department": "bgv:categoryDepartment",
+    "applications.category_class": "bgv:categoryClass",
+    "applications.category_item_type": "bgv:categoryItemType",
+    "applications.gpc_code": "bgv:gpcCategoryCode",
+    "applications.gpc_description": "bgv:gpcCategoryDescription",
+    "applications.unspsc_code": "bgv:unspscCode",
+    "applications.google_product_category_id": "bgv:googleProductCategoryId",
+    "applications.toolkit": "bgv:Toolkit",
+    "applications.draws_on": {
+      "@id": "bgv:drawsOn",
+      "@type": "@id"
+    },
+    "applications.campaign_strategy": "bgv:CampaignStrategy",
+    "applications.persona_card": "bgv:PersonaCard",
+    "applications.region": "bgv:region",
+    "applications.channel": "bgv:channel",
+    "governance.policy": "bgv:Policy",
+    "governance.has_policy": {
+      "@id": "bgv:hasPolicy",
+      "@type": "@id"
+    },
+    "governance.inherits_policies": {
+      "@id": "bgv:inheritsPolicies",
+      "@type": "xsd:boolean"
+    },
+    "governance.refusal_strategies": "bgv:refusalStrategies",
+    "governance.risk_scenarios": "bgv:riskScenarios",
+    "governance.compliance_tags": "bgv:complianceTags",
+    "governance.risk_tag": "bgv:riskTag",
+    "governance.enforcement_level": "bgv:enforcementLevel",
+    "governance.retrievable_in_llm": {
+      "@id": "bgv:retrievableInLLM",
+      "@type": "xsd:boolean"
+    },
+    "governance.automation_rule": "bgv:AutomationRule",
+    "governance.has_automation_rule": {
+      "@id": "bgv:hasAutomationRule",
+      "@type": "@id"
+    },
+    "governance.trigger_type": "bgv:triggerType",
+    "governance.monitored_metric": "bgv:monitoredMetric",
+    "governance.data_source": {
+      "@id": "bgv:dataSource",
+      "@type": "xsd:anyURI"
+    },
+    "governance.automation_rule_action": "bgv:automationAction",
+    "governance.rule": "bgv:Rule",
+    "governance.governs": {
+      "@id": "bgv:governs",
+      "@type": "@id"
+    },
+    "governance.standard": "bgv:Standard",
+    "governance.has_rule": {
+      "@id": "bgv:hasRule",
+      "@type": "@id"
+    },
+    "governance.benchmark_example": "bgv:BenchmarkExample",
+    "governance.approved_example": "bgv:ApprovedExample",
+    "governance.discouraged_example": "bgv:DiscouragedExample",
+    "governance.prohibited_example": "bgv:ProhibitedExample",
+    "governance.product_claim": "bgv:ProductClaim",
+    "governance.regulatory_disclosure": "bgv:RegulatoryDisclosure",
+    "governance.sustainability_statement": "bgv:SustainabilityStatement",
+    "governance.source_document": "bgv:SourceDocument",
+    "governance.has_approved_example": {
+      "@id": "bgv:hasApprovedExample",
+      "@type": "@id"
+    },
+    "governance.based_on": {
+      "@id": "bgv:basedOn",
+      "@type": "@id"
+    },
+    "governance.rule_type": "bgv:ruleType",
+    "governance.changes_rule": {
+      "@id": "bgv:changesRule",
+      "@type": "@id"
+    },
+    "governance.breaks_rule": {
+      "@id": "bgv:breaksRule",
+      "@type": "@id"
+    },
+    "approvals.governance_model": "bgv:governanceModel",
+    "approvals.review_workflow": "bgv:reviewWorkflow",
+    "approvals.update_policy": "bgv:updatePolicy",
+    "approvals.approver": "bgv:approver",
+    "approvals.decision": "bgv:ApprovalDecision",
+    "approvals.decision_work": {
+      "@id": "bgv:checkedWork",
+      "@type": "@id"
+    },
+    "approvals.decision_status": "bgv:approvalStatus",
+    "approvals.decision_condition": "bgv:approvalCondition",
+    "approvals.decision_expires": {
+      "@id": "bgv:approvalExpires",
+      "@type": "xsd:date"
+    },
+    "approvals.exception": "bgv:RuleException",
+    "approvals.exception_rule": {
+      "@id": "bgv:exceptionToRule",
+      "@type": "@id"
+    },
+    "approvals.evidence_record": "bgv:EvidenceRecord",
+    "approvals.audit_record": "bgv:AuditRecord",
+    "approvals.has_evidence_record": {
+      "@id": "bgv:hasEvidenceRecord",
+      "@type": "@id"
+    },
+    "approvals.decided_by": "bgv:decidedBy",
+    "approvals.decision_date": {
+      "@id": "bgv:decisionDate",
+      "@type": "xsd:date"
+    },
+    "approvals.decision_against": {
+      "@id": "bgv:decisionAgainst",
+      "@type": "@id"
+    },
+    "approvals.use_approver": "bgv:useApprover",
+    "shared.style": "bgv:BrandStyle",
+    "shared.asset_url": {
+      "@id": "bgv:assetURL",
+      "@type": "xsd:anyURI"
+    },
+    "shared.asset_preview": {
+      "@id": "bgv:assetPreview",
+      "@type": "xsd:anyURI"
+    },
+    "shared.downloadable_file": {
+      "@id": "bgv:downloadableFile",
+      "@type": "@id"
+    },
+    "shared.supporting_file": {
+      "@id": "bgv:supportingFile",
+      "@type": "@id"
+    },
+    "shared.external_system": {
+      "@id": "bgv:externalSystem",
+      "@type": "@id"
+    },
+    "shared.external_system_id": "bgv:externalSystemId",
+    "shared.visibility_rating": "bgv:visibilityRating",
+    "shared.embedding_quality": "bgv:embeddingQuality",
+    "shared.statement": "bgv:statement",
+    "shared.reason": "bgv:reason",
+    "shared.owner": "bgv:owner",
+    "shared.status": "bgv:status",
+    "shared.start_date": {
+      "@id": "bgv:startDate",
+      "@type": "xsd:date"
+    },
+    "shared.end_date": {
+      "@id": "bgv:endDate",
+      "@type": "xsd:date"
+    },
+    "verbal_identity.must_dos": "bgv:mustDos",
+    "verbal_identity.must_not_dos": "bgv:mustNotDos",
+    "visual_identity.usage_guidelines": "bgv:visualUsageGuidelines",
+    "audio_identity.usage_guidelines": "bgv:audioUsageGuidelines",
+    "applications.domain_context": "bgv:domainContext",
+    "applications.effective_during": "bgv:effectiveDuring",
+    "applications.temporary_overrides": "bgv:temporaryOverrides",
+    "governance.guard_rails": "bgv:guardRails",
+    "governance.priority": {
+      "@id": "bgv:priority",
+      "@type": "xsd:integer"
+    }
+  }
+}

@@ -431,14 +431,12 @@ h1 {
 }
 
 #tab-markdown:checked ~ .entity-example-tabs__labels label[for="tab-markdown"],
-#tab-yaml:checked ~ .entity-example-tabs__labels label[for="tab-yaml"],
 #tab-json:checked ~ .entity-example-tabs__labels label[for="tab-json"] {
   color: #d500f9;
   border-bottom: 4px solid #d500f9;
 }
 
 #tab-markdown:checked ~ .entity-example-tabs__panels .entity-example-tabs__panel--markdown,
-#tab-yaml:checked ~ .entity-example-tabs__panels .entity-example-tabs__panel--yaml,
 #tab-json:checked ~ .entity-example-tabs__panels .entity-example-tabs__panel--json {
   display: block;
 }

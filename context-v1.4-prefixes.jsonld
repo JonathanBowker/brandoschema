@@ -1,0 +1,423 @@
+{
+  "@context": {
+    "bgv": "https://brandoschema.com/",
+    "brando": "https://brandoschema.com/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "bgv:belongsToBrand": {
+      "@id": "https://brandoschema.com/belongsToBrand",
+      "@type": "@id"
+    },
+    "brando:belongsToBrand": {
+      "@id": "https://brandoschema.com/belongsToBrand",
+      "@type": "@id"
+    },
+    "bgv:listOrder": {
+      "@id": "https://brandoschema.com/listOrder",
+      "@type": "xsd:integer"
+    },
+    "brando:listOrder": {
+      "@id": "https://brandoschema.com/listOrder",
+      "@type": "xsd:integer"
+    },
+    "bgv:lastChecked": {
+      "@id": "https://brandoschema.com/lastChecked",
+      "@type": "xsd:date"
+    },
+    "brando:lastChecked": {
+      "@id": "https://brandoschema.com/lastChecked",
+      "@type": "xsd:date"
+    },
+    "bgv:visionTargetDate": {
+      "@id": "https://brandoschema.com/visionTargetDate",
+      "@type": "xsd:date"
+    },
+    "brando:visionTargetDate": {
+      "@id": "https://brandoschema.com/visionTargetDate",
+      "@type": "xsd:date"
+    },
+    "bgv:competitor": {
+      "@id": "https://brandoschema.com/competitor",
+      "@type": "@id"
+    },
+    "brando:competitor": {
+      "@id": "https://brandoschema.com/competitor",
+      "@type": "@id"
+    },
+    "bgv:parentBrand": {
+      "@id": "https://brandoschema.com/parentBrand",
+      "@type": "@id"
+    },
+    "brando:parentBrand": {
+      "@id": "https://brandoschema.com/parentBrand",
+      "@type": "@id"
+    },
+    "bgv:subBrand": {
+      "@id": "https://brandoschema.com/subBrand",
+      "@type": "@id"
+    },
+    "brando:subBrand": {
+      "@id": "https://brandoschema.com/subBrand",
+      "@type": "@id"
+    },
+    "bgv:strategyReviewDate": {
+      "@id": "https://brandoschema.com/strategyReviewDate",
+      "@type": "xsd:date"
+    },
+    "brando:strategyReviewDate": {
+      "@id": "https://brandoschema.com/strategyReviewDate",
+      "@type": "xsd:date"
+    },
+    "bgv:usesVerbalStyle": {
+      "@id": "https://brandoschema.com/usesVerbalStyle",
+      "@type": "@id"
+    },
+    "brando:usesVerbalStyle": {
+      "@id": "https://brandoschema.com/usesVerbalStyle",
+      "@type": "@id"
+    },
+    "bgv:sentenceLength": {
+      "@id": "https://brandoschema.com/sentenceLength",
+      "@type": "xsd:integer"
+    },
+    "brando:sentenceLength": {
+      "@id": "https://brandoschema.com/sentenceLength",
+      "@type": "xsd:integer"
+    },
+    "bgv:styleGuide": {
+      "@id": "https://brandoschema.com/styleGuide",
+      "@type": "@id"
+    },
+    "brando:styleGuide": {
+      "@id": "https://brandoschema.com/styleGuide",
+      "@type": "@id"
+    },
+    "bgv:taglineLockup": {
+      "@id": "https://brandoschema.com/taglineLockup",
+      "@type": "@id"
+    },
+    "brando:taglineLockup": {
+      "@id": "https://brandoschema.com/taglineLockup",
+      "@type": "@id"
+    },
+    "bgv:termReplaces": {
+      "@id": "https://brandoschema.com/termReplaces",
+      "@type": "@id"
+    },
+    "brando:termReplaces": {
+      "@id": "https://brandoschema.com/termReplaces",
+      "@type": "@id"
+    },
+    "bgv:termAlternative": {
+      "@id": "https://brandoschema.com/termAlternative",
+      "@type": "@id"
+    },
+    "brando:termAlternative": {
+      "@id": "https://brandoschema.com/termAlternative",
+      "@type": "@id"
+    },
+    "bgv:usesVisualStyle": {
+      "@id": "https://brandoschema.com/usesVisualStyle",
+      "@type": "@id"
+    },
+    "brando:usesVisualStyle": {
+      "@id": "https://brandoschema.com/usesVisualStyle",
+      "@type": "@id"
+    },
+    "bgv:visualReferenceLink": {
+      "@id": "https://brandoschema.com/visualReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "brando:visualReferenceLink": {
+      "@id": "https://brandoschema.com/visualReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "bgv:motionLogo": {
+      "@id": "https://brandoschema.com/motionLogo",
+      "@type": "@id"
+    },
+    "brando:motionLogo": {
+      "@id": "https://brandoschema.com/motionLogo",
+      "@type": "@id"
+    },
+    "bgv:usesAudioStyle": {
+      "@id": "https://brandoschema.com/usesAudioStyle",
+      "@type": "@id"
+    },
+    "brando:usesAudioStyle": {
+      "@id": "https://brandoschema.com/usesAudioStyle",
+      "@type": "@id"
+    },
+    "bgv:audioReferenceLink": {
+      "@id": "https://brandoschema.com/audioReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "brando:audioReferenceLink": {
+      "@id": "https://brandoschema.com/audioReferenceLink",
+      "@type": "xsd:anyURI"
+    },
+    "bgv:sampleRecording": {
+      "@id": "https://brandoschema.com/sampleRecording",
+      "@type": "@id"
+    },
+    "brando:sampleRecording": {
+      "@id": "https://brandoschema.com/sampleRecording",
+      "@type": "@id"
+    },
+    "bgv:audioLogoVisual": {
+      "@id": "https://brandoschema.com/audioLogoVisual",
+      "@type": "@id"
+    },
+    "brando:audioLogoVisual": {
+      "@id": "https://brandoschema.com/audioLogoVisual",
+      "@type": "@id"
+    },
+    "bgv:speechRate": {
+      "@id": "https://brandoschema.com/speechRate",
+      "@type": "xsd:integer"
+    },
+    "brando:speechRate": {
+      "@id": "https://brandoschema.com/speechRate",
+      "@type": "xsd:integer"
+    },
+    "bgv:hasContext": {
+      "@id": "https://brandoschema.com/hasContext",
+      "@type": "@id"
+    },
+    "brando:hasContext": {
+      "@id": "https://brandoschema.com/hasContext",
+      "@type": "@id"
+    },
+    "bgv:appliesToProduct": {
+      "@id": "https://brandoschema.com/appliesToProduct",
+      "@type": "@id"
+    },
+    "brando:appliesToProduct": {
+      "@id": "https://brandoschema.com/appliesToProduct",
+      "@type": "@id"
+    },
+    "bgv:hasCampaign": {
+      "@id": "https://brandoschema.com/hasCampaign",
+      "@type": "@id"
+    },
+    "brando:hasCampaign": {
+      "@id": "https://brandoschema.com/hasCampaign",
+      "@type": "@id"
+    },
+    "bgv:hasProductCategory": {
+      "@id": "https://brandoschema.com/hasProductCategory",
+      "@type": "@id"
+    },
+    "brando:hasProductCategory": {
+      "@id": "https://brandoschema.com/hasProductCategory",
+      "@type": "@id"
+    },
+    "bgv:drawsOn": {
+      "@id": "https://brandoschema.com/drawsOn",
+      "@type": "@id"
+    },
+    "brando:drawsOn": {
+      "@id": "https://brandoschema.com/drawsOn",
+      "@type": "@id"
+    },
+    "bgv:hasPolicy": {
+      "@id": "https://brandoschema.com/hasPolicy",
+      "@type": "@id"
+    },
+    "brando:hasPolicy": {
+      "@id": "https://brandoschema.com/hasPolicy",
+      "@type": "@id"
+    },
+    "bgv:inheritsPolicies": {
+      "@id": "https://brandoschema.com/inheritsPolicies",
+      "@type": "xsd:boolean"
+    },
+    "brando:inheritsPolicies": {
+      "@id": "https://brandoschema.com/inheritsPolicies",
+      "@type": "xsd:boolean"
+    },
+    "bgv:retrievableInLLM": {
+      "@id": "https://brandoschema.com/retrievableInLLM",
+      "@type": "xsd:boolean"
+    },
+    "brando:retrievableInLLM": {
+      "@id": "https://brandoschema.com/retrievableInLLM",
+      "@type": "xsd:boolean"
+    },
+    "bgv:hasAutomationRule": {
+      "@id": "https://brandoschema.com/hasAutomationRule",
+      "@type": "@id"
+    },
+    "brando:hasAutomationRule": {
+      "@id": "https://brandoschema.com/hasAutomationRule",
+      "@type": "@id"
+    },
+    "bgv:dataSource": {
+      "@id": "https://brandoschema.com/dataSource",
+      "@type": "xsd:anyURI"
+    },
+    "brando:dataSource": {
+      "@id": "https://brandoschema.com/dataSource",
+      "@type": "xsd:anyURI"
+    },
+    "bgv:governs": {
+      "@id": "https://brandoschema.com/governs",
+      "@type": "@id"
+    },
+    "brando:governs": {
+      "@id": "https://brandoschema.com/governs",
+      "@type": "@id"
+    },
+    "bgv:hasRule": {
+      "@id": "https://brandoschema.com/hasRule",
+      "@type": "@id"
+    },
+    "brando:hasRule": {
+      "@id": "https://brandoschema.com/hasRule",
+      "@type": "@id"
+    },
+    "bgv:hasApprovedExample": {
+      "@id": "https://brandoschema.com/hasApprovedExample",
+      "@type": "@id"
+    },
+    "brando:hasApprovedExample": {
+      "@id": "https://brandoschema.com/hasApprovedExample",
+      "@type": "@id"
+    },
+    "bgv:basedOn": {
+      "@id": "https://brandoschema.com/basedOn",
+      "@type": "@id"
+    },
+    "brando:basedOn": {
+      "@id": "https://brandoschema.com/basedOn",
+      "@type": "@id"
+    },
+    "bgv:changesRule": {
+      "@id": "https://brandoschema.com/changesRule",
+      "@type": "@id"
+    },
+    "brando:changesRule": {
+      "@id": "https://brandoschema.com/changesRule",
+      "@type": "@id"
+    },
+    "bgv:breaksRule": {
+      "@id": "https://brandoschema.com/breaksRule",
+      "@type": "@id"
+    },
+    "brando:breaksRule": {
+      "@id": "https://brandoschema.com/breaksRule",
+      "@type": "@id"
+    },
+    "bgv:checkedWork": {
+      "@id": "https://brandoschema.com/checkedWork",
+      "@type": "@id"
+    },
+    "brando:checkedWork": {
+      "@id": "https://brandoschema.com/checkedWork",
+      "@type": "@id"
+    },
+    "bgv:approvalExpires": {
+      "@id": "https://brandoschema.com/approvalExpires",
+      "@type": "xsd:date"
+    },
+    "brando:approvalExpires": {
+      "@id": "https://brandoschema.com/approvalExpires",
+      "@type": "xsd:date"
+    },
+    "bgv:exceptionToRule": {
+      "@id": "https://brandoschema.com/exceptionToRule",
+      "@type": "@id"
+    },
+    "brando:exceptionToRule": {
+      "@id": "https://brandoschema.com/exceptionToRule",
+      "@type": "@id"
+    },
+    "bgv:hasEvidenceRecord": {
+      "@id": "https://brandoschema.com/hasEvidenceRecord",
+      "@type": "@id"
+    },
+    "brando:hasEvidenceRecord": {
+      "@id": "https://brandoschema.com/hasEvidenceRecord",
+      "@type": "@id"
+    },
+    "bgv:decisionDate": {
+      "@id": "https://brandoschema.com/decisionDate",
+      "@type": "xsd:date"
+    },
+    "brando:decisionDate": {
+      "@id": "https://brandoschema.com/decisionDate",
+      "@type": "xsd:date"
+    },
+    "bgv:decisionAgainst": {
+      "@id": "https://brandoschema.com/decisionAgainst",
+      "@type": "@id"
+    },
+    "brando:decisionAgainst": {
+      "@id": "https://brandoschema.com/decisionAgainst",
+      "@type": "@id"
+    },
+    "bgv:assetURL": {
+      "@id": "https://brandoschema.com/assetURL",
+      "@type": "xsd:anyURI"
+    },
+    "brando:assetURL": {
+      "@id": "https://brandoschema.com/assetURL",
+      "@type": "xsd:anyURI"
+    },
+    "bgv:assetPreview": {
+      "@id": "https://brandoschema.com/assetPreview",
+      "@type": "xsd:anyURI"
+    },
+    "brando:assetPreview": {
+      "@id": "https://brandoschema.com/assetPreview",
+      "@type": "xsd:anyURI"
+    },
+    "bgv:downloadableFile": {
+      "@id": "https://brandoschema.com/downloadableFile",
+      "@type": "@id"
+    },
+    "brando:downloadableFile": {
+      "@id": "https://brandoschema.com/downloadableFile",
+      "@type": "@id"
+    },
+    "bgv:supportingFile": {
+      "@id": "https://brandoschema.com/supportingFile",
+      "@type": "@id"
+    },
+    "brando:supportingFile": {
+      "@id": "https://brandoschema.com/supportingFile",
+      "@type": "@id"
+    },
+    "bgv:externalSystem": {
+      "@id": "https://brandoschema.com/externalSystem",
+      "@type": "@id"
+    },
+    "brando:externalSystem": {
+      "@id": "https://brandoschema.com/externalSystem",
+      "@type": "@id"
+    },
+    "bgv:startDate": {
+      "@id": "https://brandoschema.com/startDate",
+      "@type": "xsd:date"
+    },
+    "brando:startDate": {
+      "@id": "https://brandoschema.com/startDate",
+      "@type": "xsd:date"
+    },
+    "bgv:endDate": {
+      "@id": "https://brandoschema.com/endDate",
+      "@type": "xsd:date"
+    },
+    "brando:endDate": {
+      "@id": "https://brandoschema.com/endDate",
+      "@type": "xsd:date"
+    },
+    "bgv:priority": {
+      "@id": "https://brandoschema.com/priority",
+      "@type": "xsd:integer"
+    },
+    "brando:priority": {
+      "@id": "https://brandoschema.com/priority",
+      "@type": "xsd:integer"
+    }
+  }
+}
